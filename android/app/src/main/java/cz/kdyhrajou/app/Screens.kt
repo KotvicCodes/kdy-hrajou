@@ -71,7 +71,12 @@ import java.util.Locale
 private fun formatDate(date: LocalDate): String = date.format(DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM))
 
 fun formatDay(date: LocalDate): String =
-    date.format(DateTimeFormatter.ofPattern("EEE ", Locale.getDefault())) + formatDate(date)
+    "${formatWeekday(date)} ${formatDate(date)}"
+
+private fun formatWeekday(date: LocalDate): String = date.format(DateTimeFormatter.ofPattern("EEE", Locale.getDefault()))
+
+private fun formatMonth(month: YearMonth): String =
+    month.format(DateTimeFormatter.ofPattern("LLLL yyyy", Locale.getDefault())).replaceFirstChar { it.titlecase(Locale.getDefault()) }
 
 @Composable
 fun AppScreen(model: MainModel) {
@@ -128,9 +133,8 @@ private fun CheckedRow(model: MainModel) {
 
 @Composable
 private fun MonthHeader(month: YearMonth) {
-    val name = month.format(DateTimeFormatter.ofPattern("LLLL yyyy", Locale.getDefault())).replaceFirstChar { it.titlecase(Locale.getDefault()) }
     Text(
-        name, Modifier.fillMaxWidth().background(paper(month.month)).padding(horizontal = 16.dp, vertical = 6.dp).semantics { heading() },
+        formatMonth(month), Modifier.fillMaxWidth().background(paper(month.month)).padding(horizontal = 16.dp, vertical = 6.dp).semantics { heading() },
         color = Ink, style = MaterialTheme.typography.titleLarge,
     )
 }
@@ -145,7 +149,7 @@ private fun ShowRow(match: Match) {
             Arrangement.Center, Alignment.CenterHorizontally,
         ) {
             Text(show.date.dayOfMonth.toString(), color = Ink, style = DayStyle)
-            Text(show.date.format(DateTimeFormatter.ofPattern("EEE", Locale.getDefault())), color = Ink, style = MaterialTheme.typography.bodyMedium)
+            Text(formatWeekday(show.date), color = Ink, style = MaterialTheme.typography.bodyMedium)
         }
         Column(Modifier.weight(1f).padding(horizontal = 14.dp, vertical = 12.dp)) {
             Text(match.bands.joinToString(" + "), style = MaterialTheme.typography.titleLarge)
