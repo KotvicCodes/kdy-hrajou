@@ -172,7 +172,7 @@ export const triSestry = (html: string, page: string): RawShow[] =>
 
 export const wohnout = (html: string, page: string): RawShow[] =>
   rows(html, ".one-data", ($, row) => ({
-    date: czechDate(row.find(".date-text").text()), title: "Wohnout", ...place(row.find(".name-text").text(), / - /),
+    date: czechDate(row.find(".date-text").text()), title: squash(`Wohnout ${row.find(".note-text").text().match(/^\s*\+.*/s)?.[0] ?? ""}`), ...place(row.find(".name-text").text(), / - /),
     url: page, tickets: cleanUrl(row.find("a.ticket-text").attr("href"), page),
   }));
 

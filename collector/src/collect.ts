@@ -28,7 +28,7 @@ export async function collect(
       && lastOk !== null && now.getTime() - Date.parse(lastOk) < EMPTY_GRACE_MS;
     const ok = found !== null && !suspicious;
     const shows: Show[] = ok
-      ? found!.map((show) => ({ ...show, ...bandOf(show, source, bands), sources: [source.id] }))
+      ? found!.flatMap((show) => perBand(show, source.id, bands, source.bandId))
       : kept.map((show) => ({ ...show, sources: [source.id] }));
     const status: SourceStatus = {
       id: source.id, name: source.name, ...(source.bandId && { bandId: source.bandId }),
@@ -42,17 +42,24 @@ export async function collect(
     generatedAt: now.toISOString(),
     sources: results.map((r) => r.status),
     bands,
-    shows: merge(results.flatMap((r) => r.shows)),
+    shows: merge(results.flatMap((r) => r.shows), bands),
   };
 }
 
-function bandOf(show: RawShow, source: Source, bands: Band[]): { bandId?: string } {
-  const bandId = source.bandId ?? bands.find((band) => mentions(show.title, band.name))?.id;
-  return bandId ? { bandId } : {};
+/** One entry for every catalogue band on the bill, so each can join what other sources say about it. */
+function perBand(show: RawShow, sourceId: string, bands: Band[], ownBandId?: string): Show[] {
+  const ids = new Set(bands.filter((band) => mentions(show.title, band.name)).map((band) => band.id));
+  if (ownBandId) ids.add(ownBandId);
+  if (ids.size === 0) return [{ ...show, sources: [sourceId] }];
+  return [...ids].map((bandId) => ({ ...show, bandId, sources: [sourceId] }));
 }
 
-/** Joins the same band, day and city reported by several sources. Earlier sources win on wording. */
-export function merge(shows: Show[]): Show[] {
+/**
+ * Joins the same band, day and city reported by several sources. Earlier sources win on wording,
+ * unless a later one names more of the bands playing.
+ */
+export function merge(shows: Show[], bands: Band[]): Show[] {
+  const billed = (title: string) => bands.filter((band) => mentions(title, band.name)).length;
   const merged = new Map<string, Show>();
   shows.forEach((show, index) => {
     const key = show.bandId ? `${show.bandId}|${show.date}|${cityKey(show.city)}` : `#${index}`;
@@ -61,6 +68,7 @@ export function merge(shows: Show[]): Show[] {
       merged.set(key, { ...show });
       return;
     }
+    if (billed(show.title) > Math.max(1, billed(existing.title))) existing.title = show.title;
     existing.time ??= show.time;
     existing.tickets ??= show.tickets;
     if (existing.time === undefined) delete existing.time;

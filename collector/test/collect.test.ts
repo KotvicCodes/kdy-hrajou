@@ -55,3 +55,14 @@ test("when one of two sources fails, the other's removal still applies", async (
   assert.equal(second.shows.length, 1);
   assert.deepEqual(second.shows[0]?.sources, ["band", "club"]);
 });
+
+test("every known band on a shared bill gets the concert, under the fuller title", async () => {
+  const guest: Band = { id: "guest", name: "Guest", site: "https://g.cz" };
+  const feed = await collect(
+    [source("band", [show({ title: "Visací zámek" })], "visaci"), source("club", [show({ title: "Visací zámek + Guest" })])],
+    [band, guest], null, page, at("2026-12-30T10:00:00Z"));
+  assert.deepEqual(feed.shows.map((s) => [s.bandId, s.title, s.sources]).sort(), [
+    ["guest", "Visací zámek + Guest", ["club"]],
+    ["visaci", "Visací zámek + Guest", ["band", "club"]],
+  ]);
+});

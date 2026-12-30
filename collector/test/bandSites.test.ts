@@ -66,6 +66,6 @@ test("trisestry, udg and wohnout", () => {
   assert.deepEqual([ts?.date, ts?.time, ts?.city, ts?.venue, ts?.tickets], ["2027-02-06", "19:00", "Pec pod Sněžkou", "KLONDIKE", "https://band.cz/vstupenky/pec"]);
   const u = site.udg(`<script type="application/ld+json">[{"@type":"MusicEvent","name":"UDG & POETIKA","startDate":"2027-04-02","location":{"name":"UDG & POETIKA / Litomyšl / MC Kotelna"}},{"@type":"MusicEvent","name":"UDG","startDate":"2027-02-12","location":{"name":"Jablonec nad Nisou, Jizerská 50"}}]</script>`, page);
   assert.deepEqual(u.map((s) => [s.city, s.venue]), [["Litomyšl", "MC Kotelna"], ["Jablonec nad Nisou", "Jizerská 50"]]);
-  const w = site.wohnout(`<div class="one-data"><span class="date-text">Datum</span><span class="name-text">Místo</span></div><div class="one-data"><span class="date-text">2.4.2027</span><span class="name-text">Kladno - Black Road Cafe</span></div>`, page);
-  assert.deepEqual(w.map((s) => [s.date, s.city, s.venue]), [["2027-04-02", "Kladno", "Black Road Cafe"]]);
+  const w = site.wohnout(`<div class="one-data"><span class="date-text">Datum</span><span class="name-text">Místo</span></div><div class="one-data"><span class="date-text">2.4.2027</span><span class="name-text">Kladno - Black Road Cafe</span><span class="note-text">+ Vypsaná fiXa</span></div>`, page);
+  assert.deepEqual(w.map((s) => [s.date, s.title, s.city, s.venue]), [["2027-04-02", "Wohnout + Vypsaná fiXa", "Kladno", "Black Road Cafe"]]);
 });
