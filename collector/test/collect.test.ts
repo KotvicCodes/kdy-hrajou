@@ -1,0 +1,57 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { collect } from "../src/collect.ts";
+import type { Band, RawShow, Source } from "../src/types.ts";
+
+const band: Band = { id: "visaci", name: "Visací zámek", site: "https://v.cz" };
+const at = (iso: string) => new Date(iso);
+const show = (over: Partial<RawShow> = {}): RawShow =>
+  ({ date: "2027-09-24", title: "VISACÍ ZÁMEK", city: "Ostrava", venue: "Barrák", url: "https://b.cz/1", ...over });
+const source = (id: string, shows: RawShow[], bandId?: string): Source =>
+  ({ id, name: id, url: `https://${id}.cz`, ...(bandId && { bandId }), parse: () => shows });
+const page = async () => "";
+const down = async () => { throw new Error("down"); };
+
+test("the same show from the band and a club becomes one entry", async () => {
+  const feed = await collect(
+    [source("band", [show({ city: "Ostrava, Přívoz" })], "visaci"), source("club", [show({ time: "20:00", tickets: "https://t.cz" }), show({ title: "Someone else" })])],
+    [band], null, page, at("2026-12-30T10:00:00Z"));
+  assert.equal(feed.shows.length, 2);
+  const joined = feed.shows.find((s) => s.bandId === "visaci");
+  assert.deepEqual(joined?.sources, ["band", "club"]);
+  assert.equal(joined?.time, "20:00");
+  assert.equal(joined?.tickets, "https://t.cz");
+});
+
+test("past shows are left out, today's stay", async () => {
+  const feed = await collect([source("club", [show({ date: "2026-12-29" }), show({ date: "2026-12-30" })])], [], null, page, at("2026-12-30T10:00:00Z"));
+  assert.deepEqual(feed.shows.map((s) => s.date), ["2026-12-30"]);
+});
+
+test("a failed source keeps its shows and is reported", async () => {
+  const sources = [source("club", [show()])];
+  const first = await collect(sources, [band], null, page, at("2026-12-30T10:00:00Z"));
+  const second = await collect(sources, [band], first, down, at("2026-12-31T10:00:00Z"));
+  assert.deepEqual(second.shows, first.shows);
+  assert.equal(second.sources[0]?.ok, false);
+  assert.equal(second.sources[0]?.lastOk, "2026-12-30T10:00:00.000Z");
+});
+
+test("a page that suddenly lists nothing is distrusted for a week, then believed", async () => {
+  const first = await collect([source("club", [show()])], [band], null, page, at("2026-12-30T10:00:00Z"));
+  const next = await collect([source("club", [])], [band], first, page, at("2026-12-31T10:00:00Z"));
+  assert.equal(next.shows.length, 1);
+  assert.equal(next.sources[0]?.ok, false);
+  const later = await collect([source("club", [])], [band], next, page, at("2027-01-07T10:00:00Z"));
+  assert.equal(later.shows.length, 0);
+  assert.equal(later.sources[0]?.ok, true);
+});
+
+test("when one of two sources fails, the other's removal still applies", async () => {
+  const both = [source("band", [show()], "visaci"), source("club", [show()])];
+  const first = await collect(both, [band], null, page, at("2026-12-30T10:00:00Z"));
+  const fetchPage = async (url: string) => { if (url.includes("band")) throw new Error("down"); return ""; };
+  const second = await collect(both, [band], first, fetchPage, at("2026-12-31T10:00:00Z"));
+  assert.equal(second.shows.length, 1);
+  assert.deepEqual(second.shows[0]?.sources, ["band", "club"]);
+});

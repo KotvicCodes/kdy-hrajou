@@ -1,0 +1,2403 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-30T18:39:22.168Z",
+ "sources": [
+  {
+   "id": "visaci-zamek",
+   "name": "visaci.cz",
+   "bandId": "visaci-zamek",
+   "ok": true,
+   "lastOk": "2026-12-30T18:39:22.168Z",
+   "count": 3
+  },
+  {
+   "id": "dark-gamballe",
+   "name": "darkgamballe.cz",
+   "bandId": "dark-gamballe",
+   "ok": true,
+   "lastOk": "2026-12-30T18:39:22.168Z",
+   "count": 6
+  },
+  {
+   "id": "rybicky-48",
+   "name": "rybicky48.cz",
+   "bandId": "rybicky-48",
+   "ok": true,
+   "lastOk": "2026-12-30T18:39:22.168Z",
+   "count": 1
+  },
+  {
+   "id": "barrak",
+   "name": "Barrák, Ostrava",
+   "ok": true,
+   "lastOk": "2026-12-30T18:39:22.168Z",
+   "count": 64
+  },
+  {
+   "id": "meetfactory",
+   "name": "MeetFactory, Praha",
+   "ok": true,
+   "lastOk": "2026-12-30T18:39:22.168Z",
+   "count": 10
+  },
+  {
+   "id": "kabinet-muz",
+   "name": "Kabinet MÚZ, Brno",
+   "ok": true,
+   "lastOk": "2026-12-30T18:39:22.168Z",
+   "count": 44
+  },
+  {
+   "id": "futurum",
+   "name": "Futurum, Praha",
+   "ok": true,
+   "lastOk": "2026-12-30T18:39:22.168Z",
+   "count": 30
+  },
+  {
+   "id": "roxy",
+   "name": "Roxy, Praha",
+   "ok": true,
+   "lastOk": "2026-12-30T18:39:22.168Z",
+   "count": 52
+  }
+ ],
+ "bands": [
+  {
+   "id": "visaci-zamek",
+   "name": "Visací zámek",
+   "site": "https://visaci.cz/koncerty"
+  },
+  {
+   "id": "dark-gamballe",
+   "name": "Dark Gamballe",
+   "site": "https://www.darkgamballe.cz/dg-koncerty/"
+  },
+  {
+   "id": "rybicky-48",
+   "name": "Rybičky 48",
+   "site": "https://rybicky48.cz/koncerty/"
+  },
+  {
+   "id": "vypsana-fixa",
+   "name": "Vypsaná fiXa",
+   "site": "https://vypsanafixa.cz/koncerty"
+  }
+ ],
+ "shows": [
+  {
+   "date": "2026-12-30",
+   "time": "23:00",
+   "title": "NYE Warm Up",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5209/nye-warm-up",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "time": "22:00",
+   "title": "New Year’s Eve 2026: Gold Rush",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5211/new-year-s-eve-2026-gold-rush",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "time": "22:00",
+   "title": "NEW YEAR’S EVE: ANIME RAVE NIGHT",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/new-years-eve-anime-rave-night/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "time": "23:00",
+   "title": "The Opening Party 2027",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5213/the-opening-party-2027",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "time": "19:00",
+   "title": "CANN - 10 LET TOUR",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/cann-10-let/pojmb/",
+   "tickets": "https://goout.net/cs/listky/cann-10-let/pojmb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "title": "William Valerián & Nadnárodní Divadlo + Vagus Dynasty",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-01-08-vagus-dynasty-william-valerian-nadnarodni-divadlo",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "title": "Voodoo Garden + Stoner Toad + Zemetras",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-01-09-voodoo-garden-zemetras-stoner-toad",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "title": "Fru Fru (křest)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-01-13-fru-fru-krest",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "title": "Dirty Chicken Mama (křest)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-01-14-dirty-chicken-mama-krest",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Esazlesa + Snackthief",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-01-15-esazlesa-hoste",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "time": "23:00",
+   "title": "JUST DANCE",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5273/just-dance",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "time": "18:00",
+   "title": "TECHNO PILATES",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5283/techno-pilates",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "time": "20:30",
+   "title": "BOTOX - NA CESTÁCH 2026/27 TOUR",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.ticketportal.cz/event/Botox-na-cestach",
+   "tickets": "https://www.ticketportal.cz/event/Botox-na-cestach",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "time": "23:00",
+   "title": "HARD DANCE VOL. 7",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5275/hard-dance-vol-7",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "title": "CHORCHESTR: 30funkyYEARS AFTER + Ministerstvo Obřany + DJ MATSUWA",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-01-16-chorchestr-30funkyyears-after-dj-matsuwa",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "time": "19:00",
+   "title": "TRANSMISSION THE SOUND OF JOY DIVISION / UK",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/transmission-the-sound-of-joy-division-uk/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "time": "20:00",
+   "title": "MICHAL PROKOP A FRAMUS FIVE",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/michal-prokop-and-framus-five/vkvpb/",
+   "tickets": "https://goout.net/cs/listky/michal-prokop-and-framus-five/vkvpb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "time": "19:00",
+   "title": "Propadleek",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5231/propadleek",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "time": "23:00",
+   "title": "JUST DANCE",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5279/just-dance",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "title": "RABIES (KŘEST) + KRANG + CF98 (PL)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-01-22-rabies-krest-krang-cf98-pl",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "time": "20:00",
+   "title": "ÚSPĚCH - 30 LET",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz/program/1715-uspech-30-let",
+   "tickets": "https://www.barrak-club.cz/cz/program/1715-uspech-30-let",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "title": "Futile Mourning (křest) + Můra + Rmut",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-01-23-futile-mourning-krest-mura",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "time": "20:00",
+   "title": "HENTAI CORPORATION - SHIRIMMING TOUR, host: MMNK",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/hentai-corporation-shirimming-tour+guest-mmnk/rmvnb/",
+   "tickets": "https://goout.net/cs/listky/hentai-corporation-shirimming-tour+guest-mmnk/rmvnb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "time": "23:00",
+   "title": "TECHNO NIGHT",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5277/techno-night",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "time": "18:30",
+   "title": "CATCH YOUR BREATH",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/4997/catch-your-breath",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "time": "18:00",
+   "title": "INGESTED / UK + PSYCROPTIC / AU + NETHERWALKER / US + TRACHEOTOMY / US",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/ingested-uk-psycroptic-au-netherwalker-us-tracheotomy-us/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "time": "15:00",
+   "title": "NOVÝ TERMÍN - VÁNOCE NA CIBULCE aneb STŘÍBRNÁ NEDĚLE ALEŠE CIBULKY",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "time": "19:30",
+   "title": "MICO",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5171/mico",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "time": "19:00",
+   "title": "THE BLACK DAHLIA MURDER / US + FUMING MOUTH / US + CELESTIAL SANCTUARY / UK",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/the-black-dahlia-murder/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "title": "Mina Hess: Daydreaming (vernisáž výstavy)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-01-26-mina-hess-daydreaming-vernisaz",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "time": "18:00",
+   "title": "SHRED FEST 2027 - OBSCURA, PESTILENCE, CRYPTIC SHIFT, THUS, DVRK",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/shred-fest-2027-obscura%2Bpestilence%2Bcryptic-shift%2Bthus%2Bdvrk/szqbqiy/",
+   "tickets": "https://goout.net/cs/shred-fest-2027-obscura%2Bpestilence%2Bcryptic-shift%2Bthus%2Bdvrk/szqbqiy/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "time": "17:00",
+   "title": "Comeback Kid",
+   "city": "Praha",
+   "venue": "MeetFactory",
+   "url": "http://www.meetfactory.cz/cs/program/detail/rfp-concerts-comeback-kid",
+   "tickets": "http://www.meetfactory.cz/cs/program/detail/rfp-concerts-comeback-kid",
+   "sources": [
+    "meetfactory"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "time": "18:30",
+   "title": "FLOOR JANSEN",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5045/floor-jansen",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "time": "19:00",
+   "title": "VLADIMÍR JAVORSKÝ & BOČEMUNI - KŘEST ALBA",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "title": "Propadleek",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-01-28-propadleek",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "time": "23:00",
+   "title": "ADAM BEYER",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5107/adam-beyer",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "time": "18:00",
+   "title": "Drum & Bass Pilates",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5285/drum-bass-pilates",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "title": "RNZ + Fobia Kid",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-01-29-rnz-fobia-kid",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "title": "EDGE OF ILLUSION + AS THEY RISE + PYROMANN + TIGHT TRAIL",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-01-30-edge-of-illusion-they-rise-pyromann-tight-trail",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "time": "23:00",
+   "title": "JUST DANCE",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5281/just-dance",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "time": "20:00",
+   "title": "VOJTAANO - ALL IN",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.smsticket.cz/vstupenky/79577-vojtaano-all-in-barrak-music-club-ostrava",
+   "tickets": "https://www.smsticket.cz/vstupenky/79577-vojtaano-all-in-barrak-music-club-ostrava",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "time": "19:00",
+   "title": "SCHMALGAUZEN",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5255/schmalgauzen",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "title": "Kubelíci + Výlet",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-02-04-kubelici-vylet",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "time": "19:00",
+   "title": "RHAPSODY OF FIRE / IT + SERIOUS BLACK / DE + SILVER DUST / CH + AEON GODS / GR + MELODIUS DEITE / TH",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/rhapsody-of-fire-it-serious-black-special-guests/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "time": "23:00",
+   "title": "BOU",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5259/bou",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "time": "23:00",
+   "title": "Devil’s House: The Body Club Night",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/devils-house-the-body-club-night/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "time": "20:00",
+   "title": "Metronome: Kollektiv Turmstrasse + HRTL + 1flfsoap",
+   "city": "Praha",
+   "venue": "MeetFactory",
+   "url": "http://www.meetfactory.cz/cs/program/detail/metronome-kollektiv-turmstrasse-hrtl-1flfsoap",
+   "tickets": "http://www.meetfactory.cz/cs/program/detail/metronome-kollektiv-turmstrasse-hrtl-1flfsoap",
+   "sources": [
+    "meetfactory"
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "time": "20:00",
+   "title": "N.O.H.A. - NOISE OF HUMAN ART",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/n-o-h-a/eegob/",
+   "tickets": "https://goout.net/cs/listky/n-o-h-a/eegob/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "time": "20:00",
+   "title": "Bernth + Mike Dawes + Charles Berthoud + Ola Englund",
+   "city": "Praha",
+   "venue": "MeetFactory",
+   "url": "http://www.meetfactory.cz/cs/program/detail/octopus-promotion-bernth",
+   "tickets": "http://www.meetfactory.cz/cs/program/detail/octopus-promotion-bernth",
+   "sources": [
+    "meetfactory"
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "time": "20:00",
+   "title": "DEBUSTROL - 40 LET TOTÁLNÍHO MASAKRU",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/debustrol-40-let-totalniho-masakru/szamtky/",
+   "tickets": "https://goout.net/cs/debustrol-40-let-totalniho-masakru/szamtky/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "time": "18:30",
+   "title": "PAIN OF TRUTH / US + BIG BOY / US + HEADBUSSA / FR",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/pain-of-truth-us-big-boy-us-headbussa-fr/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "time": "23:00",
+   "title": "SEMPER ARENA",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5245/semper-arena",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "title": "Štamgasti (křest) + Houba + P.U.M. + Louty + The Tails",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-02-06-stamgasti-krest-desky",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "time": "20:00",
+   "title": "Iceage",
+   "city": "Praha",
+   "venue": "MeetFactory",
+   "url": "http://www.meetfactory.cz/cs/program/detail/live-nation-iceage",
+   "tickets": "http://www.meetfactory.cz/cs/program/detail/live-nation-iceage",
+   "sources": [
+    "meetfactory"
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "time": "20:00",
+   "title": "TOO MANY ZOOZ: AUDIO LIPSTICK TOUR",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz/program/1687-too-many-zooz-audio-lipstick-tour",
+   "tickets": "https://www.barrak-club.cz/cz/program/1687-too-many-zooz-audio-lipstick-tour",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "title": "Meet Jako Brno",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-02-08-meet-jako-brno",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "time": "19:00",
+   "title": "MY DĚTI ZE STANICE ZOO",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "title": "Kvietah & Včely",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-02-09-kvietah-a-vcely",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "time": "19:00",
+   "title": "POCTA ZUZANĚ NAVAROVÉ",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/pocta-zuzane-navarove/szahwky/",
+   "tickets": "https://goout.net/cs/pocta-zuzane-navarove/szahwky/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "title": "Top Dream Company",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-02-10-top-dream-company",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "time": "19:00",
+   "title": "VĚRA MARTINOVÁ & MERITUM - PO 40 LETECH...SPOLU DÁL",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-11",
+   "time": "19:00",
+   "title": "GRAVE DIGGER, MOTORJESUS",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/grave-digger+motorjesus/junkb/",
+   "tickets": "https://goout.net/cs/listky/grave-digger+motorjesus/junkb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-12",
+   "time": "20:00",
+   "title": "almost monday",
+   "city": "Praha",
+   "venue": "MeetFactory",
+   "url": "http://www.meetfactory.cz/cs/program/detail/live-nation-almost-monday",
+   "tickets": "http://www.meetfactory.cz/cs/program/detail/live-nation-almost-monday",
+   "sources": [
+    "meetfactory"
+   ]
+  },
+  {
+   "date": "2027-02-12",
+   "title": "VEC + KRISS KRIMM & ZVERINA",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-02-12-vec-kriss-krimm-zverina",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "time": "23:00",
+   "title": "DAVE CLARKE",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5267/dave-clarke",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "time": "19:00",
+   "title": "MORČATA NA ÚTĚKU, VRÁŤA HOŠEK - TĚŽCE NEKOREKTNÍ TOUR",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.smsticket.cz/vstupenky/71643-morcata-na-uteku-vrata-hosek-tnt-tezce-nekorektni-tour-barrak-music-club-ostrava",
+   "tickets": "https://www.smsticket.cz/vstupenky/71643-morcata-na-uteku-vrata-hosek-tnt-tezce-nekorektni-tour-barrak-music-club-ostrava",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "title": "Pushteek fest",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-02-13-pushteek-fest",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "time": "19:00",
+   "title": "SEVERALS (KŘEST ALBA) + SEEING THINGS",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/severals-krest-alba-seeing-things/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "time": "19:00",
+   "title": "DIRTY HONEY / US",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/dirty-honey-us-2/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-02-15",
+   "time": "20:00",
+   "title": "GHINZU",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5225/ghinzu",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-02-15",
+   "time": "20:00",
+   "title": "The Legendary Pink Dots / UK+NL",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/the-legendary-pink-dots-uk-nl/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-02-16",
+   "time": "19:00",
+   "title": "ELDER / US + TEMPLE FANG / NL",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/elder-us-temple-fang-nl/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-02-16",
+   "time": "20:00",
+   "title": "Look Mum No Computer",
+   "city": "Praha",
+   "venue": "MeetFactory",
+   "url": "http://www.meetfactory.cz/cs/program/detail/live-nation-look-mum-no-computer",
+   "tickets": "http://www.meetfactory.cz/cs/program/detail/live-nation-look-mum-no-computer",
+   "sources": [
+    "meetfactory"
+   ]
+  },
+  {
+   "date": "2027-02-16",
+   "time": "17:30",
+   "title": "WHITECHAPEL, SYLOSIS, 200 STAB WOUNDS, TRIBAL GAZE",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/4849/whitechapel-sylosis-200-stab-wounds-tribal-gaze",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-02-17",
+   "time": "20:00",
+   "title": "Amble",
+   "city": "Praha",
+   "venue": "MeetFactory",
+   "url": "http://www.meetfactory.cz/cs/program/detail/live-nation-amble",
+   "tickets": "http://www.meetfactory.cz/cs/program/detail/live-nation-amble",
+   "sources": [
+    "meetfactory"
+   ]
+  },
+  {
+   "date": "2027-02-17",
+   "title": "Iggy Mayerov (křest) + teige",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-02-17-iggy-mayerov-teige",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-02-18",
+   "time": "18:00",
+   "title": "FROZEN SOUL / US + DARKEST HOUR / US + DENIAL OF LIFE / US + DETHRONED / DE",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/frozen-soul-us-darkest-hour-us-denial-of-life-us-dethroned-de/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-02-18",
+   "title": "Prago Union & Live Band",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-02-18-prago-union-live-band",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-02-18",
+   "time": "19:00",
+   "title": "TUBLATANKA, FORREST JUMP",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.ticketportal.cz/event/TUBLATANKA",
+   "tickets": "https://www.ticketportal.cz/event/TUBLATANKA",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-19",
+   "time": "23:00",
+   "title": "NIMINO",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5175/nimino",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-02-19",
+   "title": "The Creaks",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-02-19-the-creaks-show",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-02-19",
+   "time": "19:30",
+   "title": "TOTÁLNÍ NASAZENÍ + VISION DAYS + DERATIZÉŘI",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/totalni-nasazeni-vision-days-deratizeri/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "time": "22:00",
+   "title": "NIKOLINA + JAZZY",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5287/nikolina-jazzy",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "time": "20:00",
+   "title": "PRAGO UNION & LIVE BAND",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/prago-union-and-live-band/cbumb/",
+   "tickets": "https://goout.net/cs/listky/prago-union-and-live-band/cbumb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-21",
+   "time": "19:00",
+   "title": "Dead Poet Society",
+   "city": "Praha",
+   "venue": "MeetFactory",
+   "url": "http://www.meetfactory.cz/cs/program/detail/rfp-concerts-dead-poet-society",
+   "tickets": "http://www.meetfactory.cz/cs/program/detail/rfp-concerts-dead-poet-society",
+   "sources": [
+    "meetfactory"
+   ]
+  },
+  {
+   "date": "2027-02-22",
+   "time": "19:00",
+   "title": "CH’AOM (GER), EVIL WARRIORS (GER)",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/chahom+evil-warriors/wrlpb/",
+   "tickets": "https://goout.net/cs/listky/chahom+evil-warriors/wrlpb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-22",
+   "time": "20:00",
+   "title": "NIKOW",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5261/nikow",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-02-22",
+   "title": "Pavel Klusák: The Cure, architekti melancholie",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-02-22---pavel-klusak-the-cure-architekti-melancholie",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "time": "19:00",
+   "title": "ANI O DEN DÝL",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-24",
+   "time": "20:15",
+   "title": "CANN",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/4873/cann",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-02-24",
+   "time": "20:00",
+   "title": "Jacob Banks",
+   "city": "Praha",
+   "venue": "MeetFactory",
+   "url": "http://www.meetfactory.cz/cs/program/detail/live-nation-jacob-banks",
+   "tickets": "http://www.meetfactory.cz/cs/program/detail/live-nation-jacob-banks",
+   "sources": [
+    "meetfactory"
+   ]
+  },
+  {
+   "date": "2027-02-24",
+   "time": "19:00",
+   "title": "RADŮZA",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-25",
+   "time": "18:30",
+   "title": "ARKONA (RUS), SETH (FRA), THE GREAT OLD ONES (FRA)- NOVÝ TERMÍN",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/arkona%2Bseth%2Bthe-great-old-ones/szpjumy/",
+   "tickets": "https://goout.net/cs/arkona%2Bseth%2Bthe-great-old-ones/szpjumy/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-25",
+   "time": "18:30",
+   "title": "DRACONIAN / SE + SATURNUS / DK + ANN MY GUARD / HU",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/draconian-se-saturnus-dk-ann-my-guard-hu/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-02-25",
+   "time": "22:00",
+   "title": "Falcons Semester Opening Party",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5251/falcons-semester-opening-party",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "time": "20:30",
+   "title": "HELENINE OČI",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.ticketlive.sk/sk/event/helenine-oci-ostrava-26-02-2027",
+   "tickets": "https://www.ticketlive.sk/sk/event/helenine-oci-ostrava-26-02-2027",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "time": "19:00",
+   "title": "KOMUNÁL, ALŽBĚTA",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz/program/1734-komunal-alzbeta-1",
+   "tickets": "https://www.barrak-club.cz/cz/program/1734-komunal-alzbeta-1",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "title": "Winter Prague Gothic Treffen",
+   "city": "Praha",
+   "venue": "MeetFactory",
+   "url": "http://www.meetfactory.cz/cs/program/detail/winter-prague-gothic-treffen",
+   "tickets": "http://www.meetfactory.cz/cs/program/detail/winter-prague-gothic-treffen",
+   "sources": [
+    "meetfactory"
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "title": "YONAKA (UK)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-02-27-yonaka-uk",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-02-28",
+   "time": "20:30",
+   "title": "PAM RABBIT - PLANET 33 TOUR 2027, CALL DOMINIKA",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://tickets.nfctron.com/event/venetia-music-s-r-o/pam-rabbit-planet-33-tour-2027-ostrava/cart?backUrl=https%3A%2F%2Ftickets.nfctron.com%2Fhome",
+   "tickets": "https://tickets.nfctron.com/event/venetia-music-s-r-o/pam-rabbit-planet-33-tour-2027-ostrava/cart?backUrl=https%3A%2F%2Ftickets.nfctron.com%2Fhome",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-02",
+   "time": "19:30",
+   "title": "PEACHES",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5199/peaches",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-03-02",
+   "title": "Velvet Suicide: Buzz Kull (AUS) + Future Faces (CH)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-02-buzzkull",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "time": "19:30",
+   "title": "Modeselektor LIVE",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5179/modeselektor-live",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "title": "N.O.H.A.",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-03-noha",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "time": "20:00",
+   "title": "WALTARI TOUR PLZEŇ",
+   "city": "Plzeň",
+   "venue": "Pod lampou",
+   "url": "https://www.darkgamballe.cz/event/waltari-tour-plzen/",
+   "bandId": "dark-gamballe",
+   "sources": [
+    "dark-gamballe"
+   ]
+  },
+  {
+   "date": "2027-03-04",
+   "title": "COLOUR HAZE (D) + SMOKEMASTER (D)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-04-colour-haze-d-smokemaster-d",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-04",
+   "time": "20:00",
+   "title": "JELEN",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/jelen-jaro-2027/szornpy/",
+   "tickets": "https://goout.net/cs/jelen-jaro-2027/szornpy/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-04",
+   "time": "20:00",
+   "title": "WALTARI TOUR PARDUBICE",
+   "city": "Pardubice",
+   "venue": "Žlutý pes",
+   "url": "https://www.darkgamballe.cz/event/waltari-tour-pardubice/",
+   "bandId": "dark-gamballe",
+   "sources": [
+    "dark-gamballe"
+   ]
+  },
+  {
+   "date": "2027-03-05",
+   "time": "20:00",
+   "title": "WALTARI TOUR OSTRAVA",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.darkgamballe.cz/event/waltari-tour-ostrava/",
+   "bandId": "dark-gamballe",
+   "sources": [
+    "dark-gamballe",
+    "barrak"
+   ],
+   "tickets": "https://obscure.cz/cs/tickets/detail/waltari-dark-gamballe-1162"
+  },
+  {
+   "date": "2027-03-06",
+   "time": "20:00",
+   "title": "WALTARI TOUR ŽILINA",
+   "city": "Žilina",
+   "venue": "Smer klub 77",
+   "url": "https://www.darkgamballe.cz/event/waltari-tour-zilina/",
+   "bandId": "dark-gamballe",
+   "sources": [
+    "dark-gamballe"
+   ]
+  },
+  {
+   "date": "2027-03-07",
+   "time": "20:00",
+   "title": "WALTARI TOUR KOŠICE",
+   "city": "Košice",
+   "venue": "Colloseum",
+   "url": "https://www.darkgamballe.cz/event/waltari-tour-kosice/",
+   "bandId": "dark-gamballe",
+   "sources": [
+    "dark-gamballe"
+   ]
+  },
+  {
+   "date": "2027-03-09",
+   "time": "18:00",
+   "title": "CARCASS, ROTTEN SOUND, BAT",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5243/carcass-rotten-sound-bat",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-03-10",
+   "time": "20:00",
+   "title": "DAFT FUNK LIVE",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5027/daft-funk-live",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-03-10",
+   "time": "19:00",
+   "title": "DECIPHER (GRE), SUPPORT",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/decipher/szlpjqy/",
+   "tickets": "https://goout.net/cs/decipher/szlpjqy/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-10",
+   "time": "19:00",
+   "title": "ELLENDE / AT + DUIR / IT + SUNKEN / DK",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/ellende-at-duir-it-sunken-dk/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-03-10",
+   "title": "Mutanti hledaj východisko",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-10-mutanti-hledaj-vychodisko",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-11",
+   "time": "20:00",
+   "title": "MICHAL HORÁK & POLETÍME?",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/michal-horak-and-poletime-nerad-ti-to-rikam-ale-mame-tour/xqdqb/",
+   "tickets": "https://goout.net/cs/listky/michal-horak-and-poletime-nerad-ti-to-rikam-ale-mame-tour/xqdqb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-11",
+   "time": "18:00",
+   "title": "THE HALO EFFECT, LACUNA COIL, OMNIUM GATHERUM",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/4889/the-halo-effect-lacuna-coil-omnium-gatherum",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-03-12",
+   "time": "19:00",
+   "title": "BIJOUTERRIER",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.ticketportal.cz/event/BIJOUTERRIER",
+   "tickets": "https://www.ticketportal.cz/event/BIJOUTERRIER",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-12",
+   "time": "18:30",
+   "title": "EVIL INVADERS / BE + EXHORDER / US + HEATHEN / US + WARFIELD / DE",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/evil-invaders-exhorder-heathen-warfield/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-03-12",
+   "title": "Gothic Festival Brno '27",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-12-gothic-festival-brno-27",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-13",
+   "time": "23:00",
+   "title": "ELY OAKS",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5101/ely-oaks",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-03-13",
+   "title": "Gothic Festival Brno '27",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-13-gothic-festival-brno-27",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-13",
+   "time": "19:00",
+   "title": "PALACE",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5155/palace",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-03-13",
+   "time": "18:30",
+   "title": "THULCANDRA / DE + YOTH IRIA / GR + VORGA / DE",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/thulcandra-de-yoth-iria-gr-vorga-de/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-03-14",
+   "title": "Gothic Festival Brno '27",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-14-gothic-festival-brno-27",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-14",
+   "time": "19:30",
+   "title": "SON LUX",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/4977/son-lux",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-03-15",
+   "time": "19:00",
+   "title": "BRUJERIA / MX + CRIMINAL / CL",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/brujeria-mx-criminal-cl/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-03-15",
+   "title": "zea",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-15-zea",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-16",
+   "time": "19:00",
+   "title": "EMEI / US",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/emei-us/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-03-16",
+   "time": "19:00",
+   "title": "ZKURVENÍ HAVLISTI",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-17",
+   "title": "Marie April",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-17-marie-april",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "title": "BIGYUKI (JPN)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-18-bigyuki-jpn",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "time": "19:30",
+   "title": "BLACK NIGHT SORCERIES MMXXVII – WARM UP PARTY NIGHT",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/black-night-sorceries-mmxxvii-warm-up-party-night/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "time": "18:00",
+   "title": "EIVOR, RABBITOLOGY",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/4947/eivor-rabbitology",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "time": "20:00",
+   "title": "TATA BOJS",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/tata-bojs/gsskb/",
+   "tickets": "https://goout.net/cs/listky/tata-bojs/gsskb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-19",
+   "time": "23:00",
+   "title": "A.M.C & MC Phantom",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5185/a-m-c-mc-phantom",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-03-19",
+   "time": "19:00",
+   "title": "BLACK NIGHT SORCERIES FESTIVAL MMXXVI – VYPRODÁNO",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/black-night-sorceries-festival-mmxxvi/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-03-19",
+   "title": "Fish Narc (USA) + Toner (USA)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-19-fish-narc-usa-toner-usa",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-19",
+   "time": "20:00",
+   "title": "TATA BOJS",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/tata-bojs/hsskb/",
+   "tickets": "https://goout.net/cs/listky/tata-bojs/hsskb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-20",
+   "time": "23:00",
+   "title": "A.M.C & MC Phantom - DIGGING DEEP",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5187/a-m-c-mc-phantom-digging-deep",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-03-20",
+   "time": "19:00",
+   "title": "BLACK NIGHT SORCERIES FESTIVAL MMXXVI – VYPRODÁNO",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/black-night-sorceries-festival-mmxxvi-vyprodano/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-03-20",
+   "time": "17:00",
+   "title": "NECRO METAL PILGRIMS 2027",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/necro-metal-pilgrims-2027/pjdqb/",
+   "tickets": "https://goout.net/cs/listky/necro-metal-pilgrims-2027/pjdqb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-20",
+   "title": "Visací zámek",
+   "city": "Kladno",
+   "venue": "klubový koncert BLACK ROAD CAFE",
+   "url": "https://visaci.cz/concert/2027/klubovy-koncert-black-road-cafe-kladno",
+   "bandId": "visaci-zamek",
+   "sources": [
+    "visaci-zamek"
+   ]
+  },
+  {
+   "date": "2027-03-21",
+   "title": "Zu (IT)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-21-zu",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-22",
+   "time": "20:00",
+   "title": "Paris Jackson",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5247/paris-jackson",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-03-24",
+   "time": "19:00",
+   "title": "ANNA K. - VŽDYCKY SE BUDEME ZNÁT - NOVÝ TERMÍN",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz/program/1640-anna-k-vzdycky-se-budeme-znat-novy-termin",
+   "tickets": "https://www.barrak-club.cz/cz/program/1640-anna-k-vzdycky-se-budeme-znat-novy-termin",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-25",
+   "time": "20:00",
+   "title": "KALI & PETER PANN",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.aragency.cz/predprodej/ardot/kali-peter-pann-ostrava",
+   "tickets": "https://www.aragency.cz/predprodej/ardot/kali-peter-pann-ostrava",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-25",
+   "title": "Tempers (USA)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-25-tempers-usa",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-28",
+   "time": "19:00",
+   "title": "SDI, FLESHLESS, SUPPORT",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/s-d-i%2Bfleshless/szteoqy/",
+   "tickets": "https://goout.net/cs/s-d-i%2Bfleshless/szteoqy/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-31",
+   "title": "Juicebox (USA)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-03-31-juicebox-usa",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-04-01",
+   "time": "19:30",
+   "title": "JORDAN RAKEI",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5091/jordan-rakei",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-04-01",
+   "time": "20:00",
+   "title": "TRANSGLOBAL UNDERGROUND featuring NATACHA ATLAS",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/transglobal-underground-featuring-natacha-atlas/ijopb/",
+   "tickets": "https://goout.net/cs/listky/transglobal-underground-featuring-natacha-atlas/ijopb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-01",
+   "time": "19:00",
+   "title": "TROCHA KLIDU + JIŘÍ DRTIL",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/trocha-klidu-jiri-drtil/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-04-02",
+   "time": "19:00",
+   "title": "TOTÁLNÍ NASAZENÍ, VISION DAYS, DERATIZÉŘI - DÁME JEŠTĚ JEDNOU TOUR 2027",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/dame-jeste-jedno-tour-2027-totalni-nasazeni%2Bvision-days%2Bderatizeri/szbpjqy/",
+   "tickets": "https://goout.net/cs/dame-jeste-jedno-tour-2027-totalni-nasazeni%2Bvision-days%2Bderatizeri/szbpjqy/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-04",
+   "title": "Jozef Van Wissem (NL) + Josef Klíč",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-04-04-jozef-van-wissem",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-04-07",
+   "time": "19:00",
+   "title": "TROCHA KLIDU - TŘICÍTKA TOUR, JIRKA DRTIL",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.smsticket.cz/vstupenky/80382-trocha-klidu-tricitka-t-o-u-r-2027-barrak-music-club-ostrava",
+   "tickets": "https://www.smsticket.cz/vstupenky/80382-trocha-klidu-tricitka-t-o-u-r-2027-barrak-music-club-ostrava",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-08",
+   "time": "19:00",
+   "title": "CULT OF FIRE, FIRTAN, SVARTKONST - MANTRAS OF ETERNAL FIRE TOUR",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/mantras-of-eternal-fire-tour-cult-of-fire+firtan+svartkonst/xgnpb/",
+   "tickets": "https://goout.net/cs/listky/mantras-of-eternal-fire-tour-cult-of-fire+firtan+svartkonst/xgnpb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-09",
+   "time": "20:00",
+   "title": "ALKEHOL",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/alkehol/szyojqy/",
+   "tickets": "https://goout.net/cs/alkehol/szyojqy/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-10",
+   "title": "Wayfarer (USA) + Munly J. Munly (USA)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-04-10-wayfarer-usa",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-04-11",
+   "title": "Tramhaus (NL)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-04-11-tramhaus-nl-host",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-04-12",
+   "time": "19:30",
+   "title": "POMME",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5153/pomme",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-04-13",
+   "time": "19:00",
+   "title": "Bandabardó / IT",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/bandabardo-it/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-04-14",
+   "time": "19:00",
+   "title": "WITCH CLUB SATAN / NO + OTAY:ONII / CN + KRØYER / DK",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/witch-club-satan-no-otayonii-cn-kroyer-dk/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-04-15",
+   "time": "20:00",
+   "title": "PRAŽSKÝ VÝBĚR",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/prazsky-vyber/rtrob/",
+   "tickets": "https://goout.net/cs/listky/prazsky-vyber/rtrob/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-16",
+   "time": "19:00",
+   "title": "Lautr",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/lautr-2/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-04-16",
+   "time": "19:00",
+   "title": "PROTHEUS, GATE CRASHER",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/protheus-tour-jaro-2027+gate-crasher/gxxpb/",
+   "tickets": "https://goout.net/cs/listky/protheus-tour-jaro-2027+gate-crasher/gxxpb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-17",
+   "time": "20:00",
+   "title": "DEPECHE MODE VIDEOPARTY",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/depeche-mode-videoparty-15/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-04-17",
+   "time": "19:30",
+   "title": "MUCHA, HIHIHAHAHOLKY",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/mucha+hihihahaholky/qjqob/",
+   "tickets": "https://goout.net/cs/listky/mucha+hihihahaholky/qjqob/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-18",
+   "time": "17:00",
+   "title": "REVOCATION / US + DEFEATED SANITY / DE + GOROD / FR + CARNOSUS / SE",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/revocation-us-defeated-sanity-de-gorod-fr-carnosus-se/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-04-19",
+   "time": "19:00",
+   "title": "GUTSLIT (IND), ANIME TORMENT",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/gutslit%2Banime-torment/szkepqy/",
+   "tickets": "https://goout.net/cs/gutslit%2Banime-torment/szkepqy/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-22",
+   "time": "20:00",
+   "title": "EAGLE-EYE CHERRY, SACA - NOVÝ TERMÍN",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/eagle-eye-cherry/qxtmb/",
+   "tickets": "https://goout.net/cs/listky/eagle-eye-cherry/qxtmb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-23",
+   "time": "23:00",
+   "title": "2HOT2PLAY + DJ CRINGEY + FENRICK",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5257/2hot2play-dj-cringey-fenrick",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-04-23",
+   "title": "SMACK ONE",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-04-23-smack-one",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "time": "20:00",
+   "title": "DARA - ICONACLASSIC TOUR 2027",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5263/dara-iconaclassic-tour-2027",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "time": "19:00",
+   "title": "LYNCH MOB / US",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/lynch-mob-us/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "time": "16:00",
+   "title": "STROMY UMÍRAJÍ VSTOJE",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-27",
+   "time": "19:00",
+   "title": "ROBOTKA",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-29",
+   "time": "19:00",
+   "title": "BRATŘI EBENOVÉ",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-30",
+   "time": "19:00",
+   "title": "ČAD + CATASTROFY + DESTROY!",
+   "city": "Praha",
+   "venue": "Futurum",
+   "url": "https://futurum.musicbar.cz/program/cad-catastrofy-destroy/",
+   "sources": [
+    "futurum"
+   ]
+  },
+  {
+   "date": "2027-04-30",
+   "time": "23:00",
+   "title": "NEGITIV",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5265/negitiv",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-05-01",
+   "time": "19:30",
+   "title": "AS I LAY DYING, SUPPORT",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/as-i-lay-dying/wqhqb/",
+   "tickets": "https://goout.net/cs/listky/as-i-lay-dying/wqhqb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-05-07",
+   "time": "20:00",
+   "title": "DAVOVÁ PSYCHÓZA - 40 ROKOV TOUR, SUPPORT",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/davova-psychoza-40-rokov-tour/szovtqy/",
+   "tickets": "https://goout.net/cs/davova-psychoza-40-rokov-tour/szovtqy/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-05-08",
+   "time": "19:00",
+   "title": "DRAGGED INTO SUNLIGHT, MIZMOR, THIS GIFT IS A CURSE",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/dragged-into-sunlight+mizmor+this-gift-is-a-curse/ejopb/",
+   "tickets": "https://goout.net/cs/listky/dragged-into-sunlight+mizmor+this-gift-is-a-curse/ejopb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-05-13",
+   "time": "19:30",
+   "title": "CHARLOTTE CARDIN",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5193/charlotte-cardin",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-05-13",
+   "title": "Iron Lung (USA) + Skiplife + G.U.T.S. + Prügelknabe + MC Homeless (USA)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-05-13-iron-lung-usa",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-05-15",
+   "title": "BirdPen (UK, členové Archive)",
+   "city": "Brno",
+   "venue": "Kabinet MÚZ",
+   "url": "https://www.kabinetmuz.cz/program/2027-05-15-birdpen-uk-clenove-archive",
+   "sources": [
+    "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-05-17",
+   "time": "19:00",
+   "title": "LAMBRINI GIRLS",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5143/lambrini-girls",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-05-22",
+   "title": "Rybičky 48 – jEDEN KONCERT",
+   "city": "Kutná Hora",
+   "venue": "Zámek Kačina",
+   "url": "https://rybicky48.cz/koncerty/2027-05-22-kacina-zamecky-park-jeden-koncert/",
+   "tickets": "https://goout.net/cs/listky/rybicky-48-jeden-koncert/xvqlb/",
+   "bandId": "rybicky-48",
+   "sources": [
+    "rybicky-48"
+   ]
+  },
+  {
+   "date": "2027-05-24",
+   "time": "19:00",
+   "title": "CARACH ANGREN, EX DEO, IGNEA, SULD",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/carach-angren%2Bex-deo%2Bignea%2Bsuld/szxqqqy/",
+   "tickets": "https://goout.net/cs/carach-angren%2Bex-deo%2Bignea%2Bsuld/szxqqqy/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-05-29",
+   "time": "16:00",
+   "title": "HARD KARPATY FEST",
+   "city": "Slavičín",
+   "venue": "Divnice",
+   "url": "https://www.darkgamballe.cz/event/hard-karpaty-fest/",
+   "bandId": "dark-gamballe",
+   "sources": [
+    "dark-gamballe"
+   ]
+  },
+  {
+   "date": "2027-06-04",
+   "time": "23:00",
+   "title": "TUYA RAVE x VENDEX",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5229/tuya-rave-x-vendex",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-06-12",
+   "time": "19:00",
+   "title": "MAURICIO & VOLDY SHOW - NOVÝ TERMÍN",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-06-18",
+   "time": "19:00",
+   "title": "DIIV",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5201/diiv",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-06-23",
+   "time": "19:30",
+   "title": "Marc Scibilia",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5253/marc-scibilia",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-06-27",
+   "time": "20:00",
+   "title": "WILCO",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5239/wilco",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-06-28",
+   "title": "Visací zámek",
+   "city": "Uherské Hradiště",
+   "venue": "náměstí",
+   "url": "https://visaci.cz/concert/2027/namesti-uherske-hradiste",
+   "bandId": "visaci-zamek",
+   "sources": [
+    "visaci-zamek"
+   ]
+  },
+  {
+   "date": "2027-08-20",
+   "time": "19:00",
+   "title": "PERKELE, BULBULATORS, SUPPORT",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/perkele%2Bbulbulators/sziepqy/",
+   "tickets": "https://goout.net/cs/perkele%2Bbulbulators/sziepqy/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-09-03",
+   "time": "14:00",
+   "title": "METAL!!! 2027",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-09-20",
+   "time": "19:00",
+   "title": "S KŮŽÍ NA TRH",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-09-24",
+   "title": "Visací zámek",
+   "city": "Ostrava",
+   "venue": "Barrák music club, Fügnerova 595/1, 702 00 Ostrava, Přívoz",
+   "url": "https://visaci.cz/concert/2027/barrak-music-club-fugnerova-5951-702-00-ostrava-privoz-ostrava",
+   "bandId": "visaci-zamek",
+   "sources": [
+    "visaci-zamek",
+    "barrak"
+   ],
+   "time": "20:00",
+   "tickets": "https://goout.net/cs/visaci-zamek/szrqjqy/"
+  },
+  {
+   "date": "2027-10-09",
+   "time": "18:00",
+   "title": "NOKTURNO FEST 2027",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.barrak-club.cz/cz/program/1739-nokturno-fest-2027",
+   "tickets": "https://www.barrak-club.cz/cz/program/1739-nokturno-fest-2027",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-10-15",
+   "time": "20:00",
+   "title": "DUB FX",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://admin.goout.net/cs/ticketing/sale/657179/overview/",
+   "tickets": "https://admin.goout.net/cs/ticketing/sale/657179/overview/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-10-24",
+   "time": "20:00",
+   "title": "KOVACS",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/4993/kovacs",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-11-12",
+   "time": "20:00",
+   "title": "MARTINA PÁRTLOVÁ - NIKDY NEBYLO LÍP 2027",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://goout.net/cs/listky/martina-partlova-nikdy-nebylo-lip-2027/sevqb/",
+   "tickets": "https://goout.net/cs/listky/martina-partlova-nikdy-nebylo-lip-2027/sevqb/",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-11-19",
+   "time": "19:00",
+   "title": "XIII. STOLETÍ",
+   "city": "Ostrava",
+   "venue": "Barrák",
+   "url": "https://www.ticketportal.cz/event/XIII-STOLETI-12000689",
+   "tickets": "https://www.ticketportal.cz/event/XIII-STOLETI-12000689",
+   "sources": [
+    "barrak"
+   ]
+  },
+  {
+   "date": "2027-11-30",
+   "time": "18:30",
+   "title": "ANNISOKAY",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5249/annisokay",
+   "sources": [
+    "roxy"
+   ]
+  },
+  {
+   "date": "2027-12-05",
+   "time": "20:00",
+   "title": "Public Image Ltd: Actual Intelligence Tour 2027",
+   "city": "Praha",
+   "venue": "Roxy",
+   "url": "https://www.roxy.cz/events/detail/5235/public-image-ltd-actual-intelligence-tour-2027",
+   "sources": [
+    "roxy"
+   ]
+  }
+ ]
+}

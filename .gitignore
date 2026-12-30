@@ -1,0 +1,17 @@
+.toolchain/
+node_modules/
+.gradle/
+build/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+.env
+.kotlin/
+.idea/
+CLAUDE.md
+AGENTS.md
+.claude/
+.codex/
+out/
+dist/
