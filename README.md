@@ -22,9 +22,9 @@ Needs Node 22 or newer.
 
 A source that fails, or suddenly lists nothing, keeps its previous concerts and is marked in the app.
 
-To add a source, edit `collector/src/sources.ts` and add a test. First read the site's `robots.txt` and
-terms. Take only names, dates, places and links, never descriptions or images. Vypsaná fiXa is
-linked but not read because its terms forbid reuse without consent.
+To add a band, put a parser in `collector/src/bandSites.ts`, list it in `sources.ts` and add a test. First read the site's `robots.txt` and
+terms. Take only names, dates, places and links, never descriptions or images. Vypsaná fiXa and Ewa Farna are
+linked but not read because their terms forbid reuse without consent.
 
 ## App
 
