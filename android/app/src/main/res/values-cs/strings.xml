@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_shows">Koncerty</string>
+    <string name="tab_bands">Kapely</string>
+    <string name="updated">Aktualizováno %1$s</string>
+    <string name="checking">Hledám koncerty</string>
+    <string name="check_failed">Nepodařilo se načíst nové. Koncerty jsou z %1$s.</string>
+    <string name="not_connected">Zkušební verze bez aktualizací. Koncerty jsou z %1$s.</string>
+    <string name="check_now">Zkontrolovat</string>
+    <string name="empty_no_bands">Sleduj kapelu a její koncerty se objeví tady.</string>
+    <string name="empty_no_shows">Tvoje kapely teď nemají žádné koncerty.</string>
+    <string name="choose_bands">Vybrat kapely</string>
+    <string name="tickets">Vstupenky</string>
+    <string name="alerts_off">Upozornění jsou vypnutá, takže se o nových koncertech nedozvíš.</string>
+    <string name="turn_on_alerts">Zapnout upozornění</string>
+    <string name="battery_text">Když aplikaci delší dobu neotevřeš, Android může přestat hledat koncerty. Povol jí běh na pozadí, ať upozornění chodí dál.</string>
+    <string name="battery_allow">Povolit na pozadí</string>
+    <string name="band_name">Název kapely</string>
+    <string name="follow">Sledovat</string>
+    <string name="unfollow">Nesledovat</string>
+    <string name="no_shows">Žádné koncerty</string>
+    <string name="no_shows_clubs">V klubech, které čteme, nic není</string>
+    <string name="limited">Web téhle kapely nečteme, takže se dozvíš jen o koncertech v klubech uvedených níže.</string>
+    <string name="open_site">Otevřít koncerty kapely</string>
+    <string name="coverage">Kde hledáme</string>
+    <string name="source_stale">%1$s (nenačteno od %2$s)</string>
+    <string name="privacy">Seznam sledovaných kapel zůstává v tomhle telefonu. Žádné účty ani sledování. Po otevření prodeje vstupenek platí pravidla daného webu.</string>
+    <string name="channel_name">Nové koncerty</string>
+    <string name="alert_title">%1$s, %2$s</string>
+    <plurals name="shows">
+        <item quantity="one">%d koncert</item>
+        <item quantity="few">%d koncerty</item>
+        <item quantity="many">%d koncertu</item>
+        <item quantity="other">%d koncertů</item>
+    </plurals>
+    <plurals name="alert_many">
+        <item quantity="one">%d nový koncert</item>
+        <item quantity="few">%d nové koncerty</item>
+        <item quantity="many">%d nového koncertu</item>
+        <item quantity="other">%d nových koncertů</item>
+    </plurals>
+</resources>

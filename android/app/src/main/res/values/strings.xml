@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Kdy hrajou</string>
+    <string name="tab_shows">Concerts</string>
+    <string name="tab_bands">Bands</string>
+    <string name="updated">Updated %1$s</string>
+    <string name="checking">Checking for concerts</string>
+    <string name="check_failed">Could not check. Showing concerts from %1$s.</string>
+    <string name="not_connected">Test version without updates. Concerts are from %1$s.</string>
+    <string name="check_now">Check now</string>
+    <string name="empty_no_bands">Follow a band and its concerts appear here.</string>
+    <string name="empty_no_shows">Your bands have no concerts listed right now.</string>
+    <string name="choose_bands">Choose bands</string>
+    <string name="tickets">Tickets</string>
+    <string name="alerts_off">Alerts are off, so you will not hear about new concerts.</string>
+    <string name="turn_on_alerts">Turn on alerts</string>
+    <string name="battery_text">Android may stop checking for concerts when you have not opened the app for a while. Let it run in the background so alerts keep coming.</string>
+    <string name="battery_allow">Allow in background</string>
+    <string name="band_name">Band name</string>
+    <string name="follow">Follow</string>
+    <string name="unfollow">Unfollow</string>
+    <string name="no_shows">No concerts listed</string>
+    <string name="no_shows_clubs">No concerts at the clubs we read</string>
+    <string name="limited">We do not read this band\'s own site, so you only hear about concerts at the clubs below.</string>
+    <string name="open_site">Open band\'s concerts</string>
+    <string name="coverage">Where we look</string>
+    <string name="source_stale">%1$s (not read since %2$s)</string>
+    <string name="privacy">The bands you follow stay on this phone. There are no accounts and no tracking. Ticket shops have their own rules once you open them.</string>
+    <string name="channel_name">New concerts</string>
+    <string name="alert_title">%1$s in %2$s</string>
+    <plurals name="shows">
+        <item quantity="one">%d concert</item>
+        <item quantity="other">%d concerts</item>
+    </plurals>
+    <plurals name="alert_many">
+        <item quantity="one">%d new concert</item>
+        <item quantity="other">%d new concerts</item>
+    </plurals>
+</resources>
