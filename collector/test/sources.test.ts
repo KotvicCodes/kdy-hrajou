@@ -4,7 +4,7 @@ import { sources } from "../src/sources.ts";
 
 function parse(id: string, html: string) {
   const source = sources.find((s) => s.id === id)!;
-  return source.parse(html, source.url);
+  return source.parse(html, source.url, "2026-12-30");
 }
 
 test("visaci.cz: contact details pasted into the ticket link never get through", () => {
@@ -39,7 +39,7 @@ test("rybicky48.cz: played concerts are skipped", () => {
 
 test("schema.org events: nested, with broken neighbours and promoter prefixes", () => {
   const shows = parse("meetfactory", `<script type="application/ld+json">{broken</script>
-    <script type="application/ld+json">{"events":[{"@type":"MusicEvent","name":"RFP Concerts: Tom &amp; Jerry","startDate":"2027-01-27","doorTime":"17:00","url":"/d/1"}]}</script>`);
+    <script type="application/ld+json">{"events":[{"@type":"MusicEvent","name":"RFP Concerts: Tom &amp; Jerry","startDate":"2027-01-27","doorTime":"17:00","url":"/d/1"},{"@type":"MusicEvent","name":"Off","startDate":"2027-01-28","eventStatus":"https://schema.org/EventCancelled"}]}</script>`);
   assert.deepEqual(shows, [{
     date: "2027-01-27", time: "17:00", title: "Tom & Jerry", city: "Praha", venue: "MeetFactory", url: "https://www.meetfactory.cz/d/1",
   }]);

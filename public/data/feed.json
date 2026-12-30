@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T20:37:39.423Z",
+ "generatedAt": "2026-12-30T21:09:18.856Z",
  "sources": [
   {
    "id": "visaci-zamek",
    "name": "visaci.cz",
    "bandId": "visaci-zamek",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 3
   },
   {
@@ -15,7 +15,7 @@
    "name": "darkgamballe.cz",
    "bandId": "dark-gamballe",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 6
   },
   {
@@ -23,7 +23,7 @@
    "name": "rybicky48.cz",
    "bandId": "rybicky-48",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 1
   },
   {
@@ -31,7 +31,7 @@
    "name": "chinaski.cz",
    "bandId": "chinaski",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 24
   },
   {
@@ -39,7 +39,7 @@
    "name": "divokejbill.cz",
    "bandId": "divokej-bill",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 21
   },
   {
@@ -47,7 +47,7 @@
    "name": "dymytry.cz",
    "bandId": "dymytry",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 31
   },
   {
@@ -55,7 +55,7 @@
    "name": "horkyzeslize.sk",
    "bandId": "horkyze-slize",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 12
   },
   {
@@ -63,7 +63,7 @@
    "name": "inekafe.sk",
    "bandId": "ine-kafe",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 7
   },
   {
@@ -71,7 +71,7 @@
    "name": "krystof.net",
    "bandId": "krystof",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 4
   },
   {
@@ -79,7 +79,7 @@
    "name": "stozvirat.cz",
    "bandId": "sto-zvirat",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 49
   },
   {
@@ -87,7 +87,7 @@
    "name": "tatabojs.cz",
    "bandId": "tata-bojs",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 16
   },
   {
@@ -95,7 +95,7 @@
    "name": "tomasklus.cz",
    "bandId": "tomas-klus",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 22
   },
   {
@@ -103,7 +103,7 @@
    "name": "trisestry.cz",
    "bandId": "tri-sestry",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 21
   },
   {
@@ -111,7 +111,7 @@
    "name": "udg.cz",
    "bandId": "udg",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 6
   },
   {
@@ -119,43 +119,92 @@
    "name": "wohnout.cz",
    "bandId": "wohnout",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
-   "count": 14
+   "lastOk": "2026-12-30T21:09:18.856Z",
+   "count": 15
   },
   {
    "id": "barrak",
    "name": "Barrák, Ostrava",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 64
   },
   {
    "id": "meetfactory",
    "name": "MeetFactory, Praha",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 10
   },
   {
    "id": "kabinet-muz",
    "name": "Kabinet MÚZ, Brno",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 44
   },
   {
    "id": "futurum",
    "name": "Futurum, Praha",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 30
   },
   {
    "id": "roxy",
    "name": "Roxy, Praha",
    "ok": true,
-   "lastOk": "2026-12-30T20:37:39.423Z",
+   "lastOk": "2026-12-30T21:09:18.856Z",
    "count": 52
+  },
+  {
+   "id": "stoun",
+   "name": "Stoun, Frýdek-Místek",
+   "ok": true,
+   "lastOk": "2026-12-30T21:09:18.856Z",
+   "count": 7
+  },
+  {
+   "id": "milevsko",
+   "name": "DK Milevsko",
+   "ok": true,
+   "lastOk": "2026-12-30T21:09:18.856Z",
+   "count": 18
+  },
+  {
+   "id": "labut",
+   "name": "KC Labuť, Říčany",
+   "ok": true,
+   "lastOk": "2026-12-30T21:09:18.856Z",
+   "count": 29
+  },
+  {
+   "id": "vysocina-fest",
+   "name": "Vysočina Fest, Jihlava",
+   "ok": true,
+   "lastOk": "2026-12-30T21:09:18.856Z",
+   "count": 4
+  },
+  {
+   "id": "lazo-plazo",
+   "name": "Lážo Plážo Fest, Otrokovice",
+   "ok": true,
+   "lastOk": "2026-12-30T21:09:18.856Z",
+   "count": 11
+  },
+  {
+   "id": "bolka-fest",
+   "name": "Bolka Fest, Mladá Boleslav",
+   "ok": true,
+   "lastOk": "2026-12-30T21:09:18.856Z",
+   "count": 17
+  },
+  {
+   "id": "noted",
+   "name": "Ručně zapsaná oznámení",
+   "ok": true,
+   "lastOk": "2026-12-30T00:00:00.000Z",
+   "count": 11
   }
  ],
  "bands": [
@@ -291,6 +340,17 @@
    ]
   },
   {
+   "date": "2027-01-03",
+   "time": "16:30",
+   "title": "Novoroční koncert Milevského smíšeného sboru",
+   "city": "Milevsko",
+   "venue": "nám. E. Beneše",
+   "url": "https://www.milevskem.cz/akce/novorocni-koncert-milevskeho-smiseneho-sboru-2352",
+   "sources": [
+    "milevsko"
+   ]
+  },
+  {
    "date": "2027-01-08",
    "time": "19:00",
    "title": "CANN - 10 LET TOUR",
@@ -336,6 +396,17 @@
    ]
   },
   {
+   "date": "2027-01-12",
+   "time": "19:30",
+   "title": "Polydor Sextet a Sophia Lamoš",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/polydor-sextet-a-sophia-lamos",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
    "date": "2027-01-13",
    "title": "Fru Fru (křest)",
    "city": "Brno",
@@ -343,6 +414,17 @@
    "url": "https://www.kabinetmuz.cz/program/2027-01-13-fru-fru-krest",
    "sources": [
     "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "time": "20:00",
+   "title": "Jan Spálený a ASPM",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/jan-spaleny-a-aspm",
+   "sources": [
+    "labut"
    ]
   },
   {
@@ -363,6 +445,17 @@
    "url": "https://www.kabinetmuz.cz/program/2027-01-15-esazlesa-hoste",
    "sources": [
     "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "time": "19:00",
+   "title": "Hity Beatles - Pangea",
+   "city": "Milevsko",
+   "venue": "Velký sál a balkon",
+   "url": "https://www.milevskem.cz/akce/hity-beatles-pangea-402232",
+   "sources": [
+    "milevsko"
    ]
   },
   {
@@ -457,6 +550,17 @@
    ]
   },
   {
+   "date": "2027-01-20",
+   "time": "20:00",
+   "title": "VLTAVA: Marx Engels Beatles tour",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/vltava-marx-engels-beatles-tour",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
    "date": "2027-01-21",
    "time": "19:00",
    "title": "Propadleek",
@@ -480,6 +584,17 @@
   },
   {
    "date": "2027-01-22",
+   "time": "20:00",
+   "title": "Lean Wolf",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/lean-wolf",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
+   "date": "2027-01-22",
    "title": "RABIES (KŘEST) + KRANG + CF98 (PL)",
    "city": "Brno",
    "venue": "Kabinet MÚZ",
@@ -498,6 +613,17 @@
    "tickets": "https://www.barrak-club.cz/cz/program/1715-uspech-30-let",
    "sources": [
     "barrak"
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "time": "20:00",
+   "title": "Bratři & Sarapata",
+   "city": "Frýdek-Místek",
+   "venue": "Stoun",
+   "url": "https://www.stoun.cz/akce/bratri-a-sarapata-2026-11-23",
+   "sources": [
+    "stoun"
    ]
   },
   {
@@ -605,6 +731,17 @@
   },
   {
    "date": "2027-01-25",
+   "time": "17:30",
+   "title": "Pololetní koncert ZUŠ",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/pololetni-koncert-zus",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
+   "date": "2027-01-25",
    "time": "19:00",
    "title": "THE BLACK DAHLIA MURDER / US + FUMING MOUTH / US + CELESTIAL SANCTUARY / UK",
    "city": "Praha",
@@ -622,6 +759,17 @@
    "url": "https://www.kabinetmuz.cz/program/2027-01-26-mina-hess-daydreaming-vernisaz",
    "sources": [
     "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "time": "19:00",
+   "title": "MÓDA a HUDBA v Labuti",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/moda-a-hudba-v-labuti27",
+   "sources": [
+    "labut"
    ]
   },
   {
@@ -661,6 +809,17 @@
   },
   {
    "date": "2027-01-27",
+   "time": "19:30",
+   "title": "Unique quartet a Jan Smigmator",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/unique-quartet-a-jan-smigmator",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
+   "date": "2027-01-27",
    "time": "19:00",
    "title": "VLADIMÍR JAVORSKÝ & BOČEMUNI - KŘEST ALBA",
    "city": "Ostrava",
@@ -668,6 +827,17 @@
    "url": "https://www.barrak-club.cz/cz",
    "sources": [
     "barrak"
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "time": "19:30",
+   "title": "Hudební sklepy - Neřež Trio",
+   "city": "Milevsko",
+   "venue": "Galerie M",
+   "url": "https://www.milevskem.cz/akce/hudebni-sklepy-nerez-trio-402852",
+   "sources": [
+    "milevsko"
    ]
   },
   {
@@ -869,7 +1039,8 @@
    "time": "19:00",
    "bandId": "tri-sestry",
    "sources": [
-    "tri-sestry"
+    "tri-sestry",
+    "labut"
    ]
   },
   {
@@ -918,6 +1089,17 @@
    "bandId": "dymytry",
    "sources": [
     "dymytry"
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "time": "09:00",
+   "title": "Milevské maškary 2027",
+   "city": "Milevsko",
+   "venue": "nám. E. Beneše",
+   "url": "https://www.milevskem.cz/akce/milevske-maskary-2027-2387",
+   "sources": [
+    "milevsko"
    ]
   },
   {
@@ -1033,6 +1215,17 @@
   },
   {
    "date": "2027-02-09",
+   "time": "19:30",
+   "title": "Originální pražský synkopický orchestr",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/originalni-prazsky-synkopicky-orchestr",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
+   "date": "2027-02-09",
    "time": "19:00",
    "title": "POCTA ZUZANĚ NAVAROVÉ",
    "city": "Ostrava",
@@ -1041,6 +1234,17 @@
    "tickets": "https://goout.net/cs/pocta-zuzane-navarove/szahwky/",
    "sources": [
     "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "time": "20:00",
+   "title": "OLIN “45 let v tom” Výroční koncert Jaroslava Nejezchleby",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/olin-45-let-v-tom-vyrocni-koncert-jaroslava-nejezchleby",
+   "sources": [
+    "labut"
    ]
   },
   {
@@ -1074,6 +1278,17 @@
    "tickets": "https://goout.net/cs/listky/grave-digger+motorjesus/junkb/",
    "sources": [
     "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-11",
+   "time": "19:30",
+   "title": "Hudební sklepy - Blue Chiefs",
+   "city": "Milevsko",
+   "venue": "Galerie M",
+   "url": "https://www.milevskem.cz/akce/hudebni-sklepy-blue-chiefs-402853",
+   "sources": [
+    "milevsko"
    ]
   },
   {
@@ -1305,6 +1520,17 @@
    ]
   },
   {
+   "date": "2027-02-17",
+   "time": "19:30",
+   "title": "Pražské kytarové kvarteto",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/prazske-kytarove-kvarteto",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
    "date": "2027-02-18",
    "time": "18:00",
    "title": "FROZEN SOUL / US + DARKEST HOUR / US + DENIAL OF LIFE / US + DETHRONED / DE",
@@ -1403,6 +1629,18 @@
    "url": "https://futurum.musicbar.cz/program/totalni-nasazeni-vision-days-deratizeri/",
    "sources": [
     "futurum"
+   ]
+  },
+  {
+   "date": "2027-02-19",
+   "time": "20:00",
+   "title": "Vypsaná Fixa – Ideál tour 2 / 2027",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/vypsana-fixa-ideal-tour-2-2027",
+   "bandId": "vypsana-fixa",
+   "sources": [
+    "labut"
    ]
   },
   {
@@ -1534,6 +1772,17 @@
   },
   {
    "date": "2027-02-24",
+   "time": "19:30",
+   "title": "Karel Plíhal - Recitál",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/karel-plihal251",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
+   "date": "2027-02-24",
    "time": "19:00",
    "title": "RADŮZA",
    "city": "Ostrava",
@@ -1541,6 +1790,17 @@
    "url": "https://www.barrak-club.cz/cz",
    "sources": [
     "barrak"
+   ]
+  },
+  {
+   "date": "2027-02-25",
+   "time": "20:00",
+   "title": "ANIMALS 50 – Pink Floyd akusticky",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/animals-50-pink-floyd-akusticky",
+   "sources": [
+    "labut"
    ]
   },
   {
@@ -1575,6 +1835,17 @@
    "url": "https://www.roxy.cz/events/detail/5251/falcons-semester-opening-party",
    "sources": [
     "roxy"
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "time": "21:00",
+   "title": "Cocotte Minute & Mucha",
+   "city": "Frýdek-Místek",
+   "venue": "Stoun",
+   "url": "https://www.stoun.cz/akce/cocotte-minute-a-mucha-2026-11-23",
+   "sources": [
+    "stoun"
    ]
   },
   {
@@ -1639,6 +1910,17 @@
    ]
   },
   {
+   "date": "2027-02-27",
+   "time": "21:00",
+   "title": "Maniak",
+   "city": "Frýdek-Místek",
+   "venue": "Stoun",
+   "url": "https://www.stoun.cz/akce/maniak-2026-11-24",
+   "sources": [
+    "stoun"
+   ]
+  },
+  {
    "title": "Tata Bojs",
    "city": "Praha",
    "venue": "Forum Karlín",
@@ -1648,6 +1930,17 @@
    "bandId": "tata-bojs",
    "sources": [
     "tata-bojs"
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "title": "Vypsaná fiXa",
+   "city": "Pec pod Sněžkou",
+   "venue": "Klondike",
+   "url": "https://tojesenzace.cz/2026/12/16/vypsana-fixa-rozehraje-letosni-finale-idealu-19-12-v-lucerne-misto-predkapely-nastoupi-pingpongove-legendy/",
+   "bandId": "vypsana-fixa",
+   "sources": [
+    "noted"
    ]
   },
   {
@@ -1737,6 +2030,17 @@
    ]
   },
   {
+   "date": "2027-03-03",
+   "time": "19:00",
+   "title": "Pocta Haně Hegerové",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/pocta-hane-hegerove",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
    "title": "RACEK TOUR 15",
    "city": "Klášterec nad Ohří",
    "venue": "RACEK TOUR 15",
@@ -1767,6 +2071,17 @@
    "url": "https://www.kabinetmuz.cz/program/2027-03-04-colour-haze-d-smokemaster-d",
    "sources": [
     "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-04",
+   "time": "19:30",
+   "title": "Hudební sklepy - Big Dez Last Train",
+   "city": "Milevsko",
+   "venue": "Galerie M",
+   "url": "https://www.milevskem.cz/akce/hudebni-sklepy-big-dez-last-train-403052",
+   "sources": [
+    "milevsko"
    ]
   },
   {
@@ -1806,6 +2121,28 @@
    ]
   },
   {
+   "date": "2027-03-05",
+   "time": "21:00",
+   "title": "Kateřina Marie Tichá & Bandjeez",
+   "city": "Frýdek-Místek",
+   "venue": "Stoun",
+   "url": "https://www.stoun.cz/akce/katerina-marie-ticha-a-bandjeez-2027-03-05",
+   "sources": [
+    "stoun"
+   ]
+  },
+  {
+   "date": "2027-03-05",
+   "time": "19:00",
+   "title": "Kristián Šebek a Slawinski Band",
+   "city": "Milevsko",
+   "venue": "Velký sál a balkon",
+   "url": "https://www.milevskem.cz/akce/kristian-sebek-a-slawinski-band-402292",
+   "sources": [
+    "milevsko"
+   ]
+  },
+  {
    "title": "Sto zvířat",
    "city": "Olomouc",
    "venue": "S-Klub",
@@ -1816,6 +2153,17 @@
    "bandId": "sto-zvirat",
    "sources": [
     "sto-zvirat"
+   ]
+  },
+  {
+   "date": "2027-03-05",
+   "time": "20:30",
+   "title": "ŠPEJBL'S HELPRS | AC / DC revival band",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/spejbls-helprs-ac-/-dc-revival-band251",
+   "sources": [
+    "labut"
    ]
   },
   {
@@ -1857,6 +2205,17 @@
    ]
   },
   {
+   "date": "2027-03-06",
+   "time": "21:00",
+   "title": "Monkey Business",
+   "city": "Frýdek-Místek",
+   "venue": "Stoun",
+   "url": "https://www.stoun.cz/akce/monkey-business-2027-03-06",
+   "sources": [
+    "stoun"
+   ]
+  },
+  {
    "title": "Sto zvířat",
    "city": "Pardubice",
    "venue": "Žlutý pes",
@@ -1879,6 +2238,17 @@
    "bandId": "tata-bojs",
    "sources": [
     "tata-bojs"
+   ]
+  },
+  {
+   "date": "2027-03-06",
+   "title": "Vypsaná fiXa",
+   "city": "Londýn",
+   "venue": "229",
+   "url": "https://tojesenzace.cz/2026/12/16/vypsana-fixa-rozehraje-letosni-finale-idealu-19-12-v-lucerne-misto-predkapely-nastoupi-pingpongove-legendy/",
+   "bandId": "vypsana-fixa",
+   "sources": [
+    "noted"
    ]
   },
   {
@@ -2178,6 +2548,17 @@
    ]
   },
   {
+   "date": "2027-03-13",
+   "title": "Vypsaná fiXa",
+   "city": "České Budějovice",
+   "venue": "KD Vltava",
+   "url": "https://tojesenzace.cz/2026/12/16/vypsana-fixa-rozehraje-letosni-finale-idealu-19-12-v-lucerne-misto-predkapely-nastoupi-pingpongove-legendy/",
+   "bandId": "vypsana-fixa",
+   "sources": [
+    "noted"
+   ]
+  },
+  {
    "date": "2027-03-14",
    "title": "Gothic Festival Brno '27",
    "city": "Brno",
@@ -2243,6 +2624,17 @@
   },
   {
    "date": "2027-03-16",
+   "time": "19:30",
+   "title": "Walter Fischbacher Trio: Invisible Touch",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/phishbacher-trio-invisible-touch",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
+   "date": "2027-03-16",
    "time": "19:00",
    "title": "ZKURVENÍ HAVLISTI",
    "city": "Ostrava",
@@ -2250,6 +2642,17 @@
    "url": "https://www.barrak-club.cz/cz",
    "sources": [
     "barrak"
+   ]
+  },
+  {
+   "date": "2027-03-17",
+   "time": "19:30",
+   "title": "Josef Špaček – housle, Tomáš Jamník – violoncello",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/josef-spacek-housle-tomas-jamnik-violoncello",
+   "sources": [
+    "labut"
    ]
   },
   {
@@ -2399,8 +2802,10 @@
    "tickets": "https://goout.net/cs/listky/wohnout/syiqb/",
    "bandId": "wohnout",
    "sources": [
-    "wohnout"
-   ]
+    "wohnout",
+    "stoun"
+   ],
+   "time": "21:00"
   },
   {
    "date": "2027-03-20",
@@ -2483,6 +2888,17 @@
    ]
   },
   {
+   "date": "2027-03-20",
+   "title": "Vypsaná fiXa",
+   "city": "Bratislava",
+   "venue": "Randal Club",
+   "url": "https://tojesenzace.cz/2026/12/16/vypsana-fixa-rozehraje-letosni-finale-idealu-19-12-v-lucerne-misto-predkapely-nastoupi-pingpongove-legendy/",
+   "bandId": "vypsana-fixa",
+   "sources": [
+    "noted"
+   ]
+  },
+  {
    "title": "Wohnout",
    "city": "Uherské Hradiště",
    "venue": "klub Mír",
@@ -2528,6 +2944,17 @@
    ]
   },
   {
+   "date": "2027-03-24",
+   "time": "20:00",
+   "title": "Kamil Střihavka & Leaders * unplugged",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/kamil-strihavka-leaders-unplugged",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
    "date": "2027-03-25",
    "time": "20:00",
    "title": "KALI & PETER PANN",
@@ -2562,6 +2989,17 @@
    ]
   },
   {
+   "date": "2027-03-30",
+   "time": "19:30",
+   "title": "Bára Hrzánová a Condurango",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/bara-hrzanova-a-condurango",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
    "title": "RACEK TOUR 15",
    "city": "Česká Třebová",
    "venue": "RACEK TOUR 15",
@@ -2580,6 +3018,17 @@
    "url": "https://www.kabinetmuz.cz/program/2027-03-31-juicebox-usa",
    "sources": [
     "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-03-31",
+   "time": "19:00",
+   "title": "Prague Cello Quartet",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/prague-cello-quartet",
+   "sources": [
+    "labut"
    ]
   },
   {
@@ -2662,6 +3111,17 @@
    "bandId": "udg",
    "sources": [
     "udg"
+   ]
+  },
+  {
+   "date": "2027-04-02",
+   "title": "Vypsaná fiXa",
+   "city": "Jablonec nad Nisou",
+   "venue": "Eurocentrum",
+   "url": "https://tojesenzace.cz/2026/12/16/vypsana-fixa-rozehraje-letosni-finale-idealu-19-12-v-lucerne-misto-predkapely-nastoupi-pingpongove-legendy/",
+   "bandId": "vypsana-fixa",
+   "sources": [
+    "noted"
    ]
   },
   {
@@ -2771,6 +3231,17 @@
    ]
   },
   {
+   "date": "2027-04-07",
+   "time": "20:00",
+   "title": "MAD FELLAZ",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/mad-fellaz",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
    "title": "RACEK TOUR 15",
    "city": "Milevsko",
    "venue": "RACEK TOUR 15",
@@ -2778,8 +3249,10 @@
    "date": "2027-04-07",
    "bandId": "tomas-klus",
    "sources": [
-    "tomas-klus"
-   ]
+    "tomas-klus",
+    "milevsko"
+   ],
+   "time": "19:00"
   },
   {
    "date": "2027-04-07",
@@ -2864,7 +3337,8 @@
    "tickets": "https://www.kclabut.cz/program/sto-zvirat27",
    "bandId": "sto-zvirat",
    "sources": [
-    "sto-zvirat"
+    "sto-zvirat",
+    "labut"
    ]
   },
   {
@@ -2877,6 +3351,18 @@
    "bandId": "tata-bojs",
    "sources": [
     "tata-bojs"
+   ]
+  },
+  {
+   "date": "2027-04-09",
+   "time": "21:00",
+   "title": "vypsaná Fixa: Ideál tour 2027",
+   "city": "Frýdek-Místek",
+   "venue": "Stoun",
+   "url": "https://www.stoun.cz/akce/vypsana-fixa-ideal-tour-2027-2027-04-09",
+   "bandId": "vypsana-fixa",
+   "sources": [
+    "stoun"
    ]
   },
   {
@@ -3017,6 +3503,17 @@
    ]
   },
   {
+   "date": "2027-04-14",
+   "time": "19:30",
+   "title": "Matej Šabík – klavír",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/matej-sabik-klavir",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
    "title": "RACEK TOUR 15",
    "city": "Tábor",
    "venue": "RACEK TOUR 15",
@@ -3048,6 +3545,17 @@
    "tickets": "https://goout.net/cs/listky/prazsky-vyber/rtrob/",
    "sources": [
     "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-16",
+   "time": "20:00",
+   "title": "Laura a její tygři",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/laura-a-jeji-tygri",
+   "sources": [
+    "labut"
    ]
   },
   {
@@ -3109,6 +3617,18 @@
    ]
   },
   {
+   "date": "2027-04-16",
+   "time": "20:00",
+   "title": "Vypsaná Fixa: Ideál tour 2027",
+   "city": "Milevsko",
+   "venue": "Dům kultury Milevsko",
+   "url": "https://www.milevskem.cz/akce/vypsana-fixa-ideal-tour-2027-2454",
+   "bandId": "vypsana-fixa",
+   "sources": [
+    "milevsko"
+   ]
+  },
+  {
    "title": "Wohnout",
    "city": "Jičín",
    "venue": "Masarykovo divadlo",
@@ -3129,6 +3649,17 @@
    "url": "https://futurum.musicbar.cz/program/depeche-mode-videoparty-15/",
    "sources": [
     "futurum"
+   ]
+  },
+  {
+   "date": "2027-04-17",
+   "title": "Ewa Farna",
+   "city": "Plzeň",
+   "venue": "Plzeňský Majáles",
+   "url": "https://www.plzenskymajales.cz/",
+   "bandId": "ewa-farna",
+   "sources": [
+    "noted"
    ]
   },
   {
@@ -3222,6 +3753,17 @@
    "bandId": "tomas-klus",
    "sources": [
     "tomas-klus"
+   ]
+  },
+  {
+   "date": "2027-04-21",
+   "time": "19:00",
+   "title": "Rockové balady při svíčkách",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/rockove-balady-pri-svickach",
+   "sources": [
+    "labut"
    ]
   },
   {
@@ -3319,6 +3861,17 @@
    ]
   },
   {
+   "date": "2027-04-24",
+   "title": "Ewa Farna",
+   "city": "Hradec Králové",
+   "venue": "Hradecký Majáles, Flošna",
+   "url": "https://www.vecerni-praha.cz/majales-2027-odhalil-prvni-hvezdu-vystoupi-ewa-farna/",
+   "bandId": "ewa-farna",
+   "sources": [
+    "noted"
+   ]
+  },
+  {
    "title": "RACEK TOUR 15",
    "city": "Domažlice",
    "venue": "RACEK TOUR 15",
@@ -3410,6 +3963,17 @@
    ]
   },
   {
+   "date": "2027-04-28",
+   "time": "19:30",
+   "title": "Jakub Smolík \"40 let s vámi\"",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/jakub-smolik-40-let-s-vami",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
    "date": "2027-04-29",
    "time": "19:00",
    "title": "BRATŘI EBENOVÉ",
@@ -3418,6 +3982,17 @@
    "url": "https://www.barrak-club.cz/cz",
    "sources": [
     "barrak"
+   ]
+  },
+  {
+   "date": "2027-04-29",
+   "time": "19:30",
+   "title": "Hudební sklepy - Sugar Queen Blues",
+   "city": "Milevsko",
+   "venue": "Galerie M",
+   "url": "https://www.milevskem.cz/akce/hudebni-sklepy-sugar-queen-blues-403303",
+   "sources": [
+    "milevsko"
    ]
   },
   {
@@ -3490,6 +4065,17 @@
    ]
   },
   {
+   "date": "2027-05-01",
+   "title": "Ewa Farna",
+   "city": "Praha",
+   "venue": "Pražský Majáles, letiště Letňany",
+   "url": "https://www.vecerni-praha.cz/majales-2027-odhalil-prvni-hvezdu-vystoupi-ewa-farna/",
+   "bandId": "ewa-farna",
+   "sources": [
+    "noted"
+   ]
+  },
+  {
    "title": "Sto zvířat",
    "city": "Jílové u Děčína",
    "venue": "Areál Zámku",
@@ -3548,6 +4134,28 @@
    ]
   },
   {
+   "date": "2027-05-08",
+   "title": "Ewa Farna",
+   "city": "Ostrava",
+   "venue": "Ostravský Majáles, Dolní oblast Vítkovice",
+   "url": "https://www.vecerni-praha.cz/majales-2027-odhalil-prvni-hvezdu-vystoupi-ewa-farna/",
+   "bandId": "ewa-farna",
+   "sources": [
+    "noted"
+   ]
+  },
+  {
+   "date": "2027-05-08",
+   "time": "14:30",
+   "title": "Rock na zimáku 2027",
+   "city": "Milevsko",
+   "venue": "SPOS Milevsko",
+   "url": "https://www.milevskem.cz/akce/rock-na-zimaku-2027-2325",
+   "sources": [
+    "milevsko"
+   ]
+  },
+  {
    "title": "Sto zvířat",
    "city": "Praha",
    "venue": "Jedličkův ústav",
@@ -3559,6 +4167,17 @@
    ]
   },
   {
+   "date": "2027-05-12",
+   "time": "19:30",
+   "title": "Musica Dolce Vita",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/musica-dolce-vita",
+   "sources": [
+    "labut"
+   ]
+  },
+  {
    "title": "RACEK TOUR 15",
    "city": "Litoměřice",
    "venue": "RACEK TOUR 15",
@@ -3567,6 +4186,17 @@
    "bandId": "tomas-klus",
    "sources": [
     "tomas-klus"
+   ]
+  },
+  {
+   "date": "2027-05-13",
+   "time": "19:30",
+   "title": "Hudební sklepy - Lorenzo Sanchez",
+   "city": "Milevsko",
+   "venue": "Galerie M",
+   "url": "https://www.milevskem.cz/akce/hudebni-sklepy-lorenzo-sanchez-403414",
+   "sources": [
+    "milevsko"
    ]
   },
   {
@@ -3591,6 +4221,17 @@
    ]
   },
   {
+   "date": "2027-05-14",
+   "time": "20:00",
+   "title": "Markéta Irglová a smyčcový kvintet",
+   "city": "Milevsko",
+   "venue": "Milevský klášter – bazilika",
+   "url": "https://www.milevskem.cz/akce/marketa-irglova-a-smyccovy-kvintet-411710",
+   "sources": [
+    "milevsko"
+   ]
+  },
+  {
    "title": "Sto zvířat",
    "city": "Kuřim",
    "venue": "KD",
@@ -3609,6 +4250,17 @@
    "url": "https://www.kabinetmuz.cz/program/2027-05-15-birdpen-uk-clenove-archive",
    "sources": [
     "kabinet-muz"
+   ]
+  },
+  {
+   "date": "2027-05-15",
+   "title": "Ewa Farna",
+   "city": "Brno",
+   "venue": "Brněnský Majáles, Výstaviště",
+   "url": "https://www.vecerni-praha.cz/majales-2027-odhalil-prvni-hvezdu-vystoupi-ewa-farna/",
+   "bandId": "ewa-farna",
+   "sources": [
+    "noted"
    ]
   },
   {
@@ -3631,6 +4283,17 @@
    "bandId": "sto-zvirat",
    "sources": [
     "sto-zvirat"
+   ]
+  },
+  {
+   "date": "2027-05-16",
+   "time": "19:00",
+   "title": "Muzikály Naruby",
+   "city": "Milevsko",
+   "venue": "Velký sál a balkon",
+   "url": "https://www.milevskem.cz/akce/muzikaly-naruby-403008",
+   "sources": [
+    "milevsko"
    ]
   },
   {
@@ -3763,6 +4426,27 @@
    ]
   },
   {
+   "date": "2027-05-28",
+   "title": "ARGEMA",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
+   "date": "2027-05-28",
+   "title": "Ewa Farna",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "bandId": "ewa-farna",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
    "title": "Chinaski",
    "city": "Olomouc",
    "venue": "YOLO fest",
@@ -3771,6 +4455,46 @@
    "bandId": "chinaski",
    "sources": [
     "chinaski"
+   ]
+  },
+  {
+   "date": "2027-05-28",
+   "title": "jelen",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
+   "date": "2027-05-28",
+   "title": "M. Pártlová",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
+   "date": "2027-05-28",
+   "title": "Mňága a Ždorp",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
+   "date": "2027-05-28",
+   "title": "No-name",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
    ]
   },
   {
@@ -3798,6 +4522,57 @@
    ]
   },
   {
+   "date": "2027-05-28",
+   "title": "wohnout",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "bandId": "wohnout",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
+   "date": "2027-05-28",
+   "title": "WOTAZNÍK",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
+   "date": "2027-05-29",
+   "title": "ACCEPT",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
+   "date": "2027-05-29",
+   "title": "CITRON",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
+   "date": "2027-05-29",
+   "title": "DOGA",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
    "date": "2027-05-29",
    "time": "16:00",
    "title": "HARD KARPATY FEST",
@@ -3807,6 +4582,26 @@
    "bandId": "dark-gamballe",
    "sources": [
     "dark-gamballe"
+   ]
+  },
+  {
+   "date": "2027-05-29",
+   "title": "KOMUNÁL",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
+   "date": "2027-05-29",
+   "title": "PANOPTIKO",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
    ]
   },
   {
@@ -3867,6 +4662,46 @@
    ]
   },
   {
+   "date": "2027-05-29",
+   "title": "TRAUTENBERK",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
+   "date": "2027-05-29",
+   "title": "TUBLATANKA",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
+   "date": "2027-05-29",
+   "title": "WALDA GANG",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
+   "date": "2027-05-29",
+   "title": "WIX L. Odháněl",
+   "city": "Mladá Boleslav",
+   "venue": "Bolka Fest",
+   "url": "https://www.bolkafest.cz/",
+   "sources": [
+    "bolka-fest"
+   ]
+  },
+  {
    "title": "Sto zvířat",
    "city": "Turnov",
    "venue": "Staročeské řemeselnické trhy",
@@ -3875,6 +4710,17 @@
    "bandId": "sto-zvirat",
    "sources": [
     "sto-zvirat"
+   ]
+  },
+  {
+   "date": "2027-06-02",
+   "time": "19:30",
+   "title": "Afflatus kvintet",
+   "city": "Říčany",
+   "venue": "KC Labuť",
+   "url": "https://www.kclabut.cz/program/afflatus-kvintet",
+   "sources": [
+    "labut"
    ]
   },
   {
@@ -3996,6 +4842,48 @@
    ]
   },
   {
+   "date": "2027-06-10",
+   "time": "19:30",
+   "title": "Hudební sklepy - Luboš Pospíšil Trio",
+   "city": "Milevsko",
+   "venue": "Galerie M",
+   "url": "https://www.milevskem.cz/akce/hudebni-sklepy-lubos-pospisil-trio-403418",
+   "sources": [
+    "milevsko"
+   ]
+  },
+  {
+   "date": "2027-06-11",
+   "title": "Civilní Obrana",
+   "city": "Otrokovice",
+   "venue": "Lážo Plážo Fest",
+   "url": "https://lazoplazofest.cz/cs/program.html",
+   "sources": [
+    "lazo-plazo"
+   ]
+  },
+  {
+   "date": "2027-06-11",
+   "title": "David Koller",
+   "city": "Otrokovice",
+   "venue": "Lážo Plážo Fest",
+   "url": "https://lazoplazofest.cz/cs/program.html",
+   "sources": [
+    "lazo-plazo"
+   ]
+  },
+  {
+   "date": "2027-06-11",
+   "title": "Ewa Farna",
+   "city": "Otrokovice",
+   "venue": "Lážo Plážo Fest",
+   "url": "https://lazoplazofest.cz/cs/program.html",
+   "bandId": "ewa-farna",
+   "sources": [
+    "lazo-plazo"
+   ]
+  },
+  {
    "title": "Sto zvířat",
    "city": "Chotěmice",
    "venue": "Vesnický klub",
@@ -4007,6 +4895,27 @@
    ]
   },
   {
+   "date": "2027-06-11",
+   "title": "Tři sestry",
+   "city": "Otrokovice",
+   "venue": "Lážo Plážo Fest",
+   "url": "https://lazoplazofest.cz/cs/program.html",
+   "bandId": "tri-sestry",
+   "sources": [
+    "lazo-plazo"
+   ]
+  },
+  {
+   "date": "2027-06-12",
+   "title": "Harlej",
+   "city": "Otrokovice",
+   "venue": "Lážo Plážo Fest",
+   "url": "https://lazoplazofest.cz/cs/program.html",
+   "sources": [
+    "lazo-plazo"
+   ]
+  },
+  {
    "title": "Lážo Plážo Fest",
    "city": "Otrokovice",
    "venue": "Lážo Plážo Fest",
@@ -4015,7 +4924,28 @@
    "time": "16:00",
    "bandId": "ine-kafe",
    "sources": [
-    "ine-kafe"
+    "ine-kafe",
+    "lazo-plazo"
+   ]
+  },
+  {
+   "date": "2027-06-12",
+   "title": "Majk Spirit",
+   "city": "Otrokovice",
+   "venue": "Lážo Plážo Fest",
+   "url": "https://lazoplazofest.cz/cs/program.html",
+   "sources": [
+    "lazo-plazo"
+   ]
+  },
+  {
+   "date": "2027-06-12",
+   "title": "Marek Ztracený",
+   "city": "Otrokovice",
+   "venue": "Lážo Plážo Fest",
+   "url": "https://lazoplazofest.cz/cs/program.html",
+   "sources": [
+    "lazo-plazo"
    ]
   },
   {
@@ -4027,6 +4957,16 @@
    "url": "https://www.barrak-club.cz/cz",
    "sources": [
     "barrak"
+   ]
+  },
+  {
+   "date": "2027-06-12",
+   "title": "Polemic",
+   "city": "Otrokovice",
+   "venue": "Lážo Plážo Fest",
+   "url": "https://lazoplazofest.cz/cs/program.html",
+   "sources": [
+    "lazo-plazo"
    ]
   },
   {
@@ -4062,6 +5002,28 @@
    "bandId": "sto-zvirat",
    "sources": [
     "sto-zvirat"
+   ]
+  },
+  {
+   "date": "2027-06-12",
+   "title": "Tomáš Klus",
+   "city": "Otrokovice",
+   "venue": "Lážo Plážo Fest",
+   "url": "https://lazoplazofest.cz/cs/program.html",
+   "bandId": "tomas-klus",
+   "sources": [
+    "lazo-plazo"
+   ]
+  },
+  {
+   "date": "2027-06-12",
+   "title": "Vypsaná fiXa",
+   "city": "Otrokovice",
+   "venue": "Lážo Plážo Fest",
+   "url": "https://lazoplazofest.cz/cs/program.html",
+   "bandId": "vypsana-fixa",
+   "sources": [
+    "lazo-plazo"
    ]
   },
   {
@@ -4296,6 +5258,17 @@
   },
   {
    "date": "2027-06-27",
+   "title": "Ewa Farna",
+   "city": "Kolín",
+   "venue": "Coolin Festival, Kmochův ostrov",
+   "url": "https://kolinsky.denik.cz/volny-cas/festivaly-na-kolinsku-budou-nabite-brod-1995-a-coolin-odhaluji-prvni-hvezdy/",
+   "bandId": "ewa-farna",
+   "sources": [
+    "noted"
+   ]
+  },
+  {
+   "date": "2027-06-27",
    "time": "20:00",
    "title": "WILCO",
    "city": "Praha",
@@ -4376,6 +5349,37 @@
    ]
   },
   {
+   "date": "2027-07-08",
+   "title": "Calin",
+   "city": "Jihlava",
+   "venue": "Vysočina Fest",
+   "url": "https://www.vysocinafest.cz/interpreti/calin",
+   "sources": [
+    "vysocina-fest"
+   ]
+  },
+  {
+   "date": "2027-07-08",
+   "title": "Ewa Farna",
+   "city": "Jihlava",
+   "venue": "Vysočina Fest",
+   "url": "https://www.vysocinafest.cz/interpreti/ewa-farna",
+   "bandId": "ewa-farna",
+   "sources": [
+    "vysocina-fest"
+   ]
+  },
+  {
+   "date": "2027-07-09",
+   "title": "Marek Ztracený",
+   "city": "Jihlava",
+   "venue": "Vysočina Fest",
+   "url": "https://www.vysocinafest.cz/interpreti/marek-ztraceny",
+   "sources": [
+    "vysocina-fest"
+   ]
+  },
+  {
    "title": "Chinaski",
    "city": "Přerov",
    "venue": "Velká Morava Fest",
@@ -4384,6 +5388,16 @@
    "bandId": "chinaski",
    "sources": [
     "chinaski"
+   ]
+  },
+  {
+   "date": "2027-07-10",
+   "title": "Kabát",
+   "city": "Jihlava",
+   "venue": "Vysočina Fest",
+   "url": "https://www.vysocinafest.cz/interpreti/kabat",
+   "sources": [
+    "vysocina-fest"
    ]
   },
   {
@@ -4514,6 +5528,17 @@
    ]
   },
   {
+   "date": "2027-07-23",
+   "time": "20:00",
+   "title": "Večer filmových melodií",
+   "city": "Milevsko",
+   "venue": "Milevský klášter - 1. nádvoří",
+   "url": "https://www.milevskem.cz/akce/vecer-filmovych-melodii-2353",
+   "sources": [
+    "milevsko"
+   ]
+  },
+  {
    "title": "Chinaski",
    "city": "Boršice",
    "venue": "Hudba na vinicích",
@@ -4546,6 +5571,17 @@
    "bandId": "dymytry",
    "sources": [
     "dymytry"
+   ]
+  },
+  {
+   "date": "2027-07-25",
+   "time": "20:00",
+   "title": "Čechomor",
+   "city": "Milevsko",
+   "venue": "Milevský klášter - 1. nádvoří",
+   "url": "https://www.milevskem.cz/akce/cechomor-2322",
+   "sources": [
+    "milevsko"
    ]
   },
   {
@@ -5062,6 +6098,17 @@
    ]
   },
   {
+   "date": "2027-09-30",
+   "time": "19:30",
+   "title": "Hudební sklepy - Jan Hrubý & přátelé",
+   "city": "Milevsko",
+   "venue": "Galerie M",
+   "url": "https://www.milevskem.cz/akce/hudebni-sklepy-jan-hruby-pratele-403419",
+   "sources": [
+    "milevsko"
+   ]
+  },
+  {
    "date": "2027-10-09",
    "time": "18:00",
    "title": "NOKTURNO FEST 2027",
@@ -5179,13 +6226,25 @@
    ]
   },
   {
-   "title": "Wohnout",
+   "title": "Wohnout + Vypsaná fiXa",
    "city": "Praha",
    "venue": "O2 Universum",
    "url": "https://www.wohnout.cz/koncerty",
    "date": "2027-12-16",
    "tickets": "https://www.o2universum.cz/events/wohnout-vypsana-fixa-uhlavni-pratele/",
    "bandId": "wohnout",
+   "sources": [
+    "wohnout"
+   ]
+  },
+  {
+   "title": "Wohnout + Vypsaná fiXa",
+   "city": "Praha",
+   "venue": "O2 Universum",
+   "url": "https://www.wohnout.cz/koncerty",
+   "date": "2027-12-16",
+   "tickets": "https://www.o2universum.cz/events/wohnout-vypsana-fixa-uhlavni-pratele/",
+   "bandId": "vypsana-fixa",
    "sources": [
     "wohnout"
    ]

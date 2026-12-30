@@ -4,6 +4,16 @@ import { cityKey, mentions, pragueToday } from "./text.ts";
 /** How long an empty page is treated as a fault when the source used to list upcoming shows. */
 const EMPTY_GRACE_MS = 7 * 24 * 60 * 60 * 1000;
 
+/** How long hand-written concerts count as fresh. After that the app says when they were checked. */
+const NOTED_FRESH_MS = 45 * 24 * 60 * 60 * 1000;
+export const NOTED_ID = "noted";
+
+export interface Noted {
+  /** Day of the last check, YYYY-MM-DD. */
+  on: string;
+  shows: RawShow[];
+}
+
 export type FetchPage = (url: string) => Promise<string>;
 
 /**
@@ -11,7 +21,7 @@ export type FetchPage = (url: string) => Promise<string>;
  * previous shows, so a redesign never makes concerts vanish.
  */
 export async function collect(
-  sources: Source[], bands: Band[], previous: Feed | null, fetchPage: FetchPage, now: Date,
+  sources: Source[], bands: Band[], previous: Feed | null, fetchPage: FetchPage, now: Date, noted?: Noted,
 ): Promise<Feed> {
   const today = pragueToday(now);
   const results = await Promise.all(sources.map(async (source) => {
@@ -19,7 +29,7 @@ export async function collect(
     const kept = (previous?.shows ?? []).filter((s) => s.sources.includes(source.id) && s.date >= today);
     let found: RawShow[] | null = null;
     try {
-      found = source.parse(await fetchPage(source.url), source.url).filter((s) => s.date >= today && s.title);
+      found = source.parse(await fetchPage(source.url), source.url, today).filter((s) => s.date >= today && s.title);
     } catch {
       found = null;
     }
@@ -36,6 +46,18 @@ export async function collect(
     };
     return { shows, status };
   }));
+
+  if (noted) {
+    const checked = `${noted.on}T00:00:00.000Z`;
+    const shows = noted.shows.filter((s) => s.date >= today).flatMap((show) => perBand(show, NOTED_ID, bands));
+    results.push({
+      shows,
+      status: {
+        id: NOTED_ID, name: "Ručně zapsaná oznámení", ok: now.getTime() - Date.parse(checked) < NOTED_FRESH_MS,
+        lastOk: checked, count: shows.length,
+      },
+    });
+  }
 
   return {
     version: 1,

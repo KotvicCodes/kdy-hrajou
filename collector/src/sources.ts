@@ -1,11 +1,14 @@
 import * as cheerio from "cheerio";
 import * as site from "./bandSites.ts";
+import * as events from "./eventSites.ts";
 import type { Band, RawShow, Source } from "./types.ts";
 import { cleanUrl, isoDate, squash } from "./text.ts";
 
 /**
- * Before adding a source, read its robots.txt and terms. Only names, dates, places and links are
- * taken, never descriptions or images.
+ * Before adding a source, read its robots.txt, terms and page footer. Only names, dates, places and
+ * links are taken, never descriptions or images. Read and turned down, because they forbid reuse or
+ * automated reading: ewafarna.com and ewafarna.pl, vypsanafixa.cz, majales.cz, o2universum.cz,
+ * o2arena.cz and kostelecno.cz. klondikeklub.cz refuses to show its robots.txt.
  */
 
 export const bands: Band[] = [
@@ -24,7 +27,8 @@ export const bands: Band[] = [
   { id: "tri-sestry", name: "Tři sestry", site: "https://trisestry.cz/koncerty" },
   { id: "udg", name: "UDG", site: "https://udg.cz/" },
   { id: "wohnout", name: "Wohnout", site: "https://www.wohnout.cz/koncerty" },
-  // Their terms forbid reusing the site without consent, so they are linked and never read.
+  // Their terms forbid reusing the site without consent, so they are linked and never read. Halls,
+  // festivals and noted.ts supply their concerts.
   { id: "ewa-farna", name: "Ewa Farna", site: "https://ewafarna.com/koncerty/" },
   { id: "vypsana-fixa", name: "Vypsaná fiXa", site: "https://vypsanafixa.cz/koncerty" },
 ];
@@ -43,7 +47,8 @@ function jsonLd(venue: string, city: string) {
       if (!node || typeof node !== "object") return;
       const event = node as Record<string, unknown>;
       const start = String(event["startDate"] ?? "");
-      if (/Event$/.test(String(event["@type"])) && /^\d{4}-\d\d-\d\d/.test(start) && event["name"]) {
+      const cancelled = /Cancelled$/.test(String(event["eventStatus"]));
+      if (!cancelled && /Event$/.test(String(event["@type"])) && /^\d{4}-\d\d-\d\d/.test(start) && event["name"]) {
         const offer = asArray(event["offers"])[0] as Record<string, unknown> | undefined;
         const time = start.slice(11, 16) || String(event["doorTime"] ?? "");
         const tickets = cleanUrl(offer?.["url"] as string | undefined, page);
@@ -132,4 +137,10 @@ export const sources: Source[] = [
   { id: "kabinet-muz", name: "Kabinet MÚZ, Brno", url: "https://www.kabinetmuz.cz/program", parse: kabinet },
   { id: "futurum", name: "Futurum, Praha", url: "https://futurum.musicbar.cz/program/", parse: futurum },
   { id: "roxy", name: "Roxy, Praha", url: "https://www.roxy.cz/", parse: roxy },
+  { id: "stoun", name: "Stoun, Frýdek-Místek", url: "https://www.stoun.cz/program.ics", parse: events.stoun },
+  { id: "milevsko", name: "DK Milevsko", url: "https://www.milevskem.cz/rss_program", parse: events.milevsko },
+  { id: "labut", name: "KC Labuť, Říčany", url: "https://www.kclabut.cz/program", parse: events.labut },
+  { id: "vysocina-fest", name: "Vysočina Fest, Jihlava", url: "https://www.vysocinafest.cz/lineup", parse: events.vysocinaFest },
+  { id: "lazo-plazo", name: "Lážo Plážo Fest, Otrokovice", url: "https://lazoplazofest.cz/cs/program.html", parse: events.lazoPlazo },
+  { id: "bolka-fest", name: "Bolka Fest, Mladá Boleslav", url: "https://www.bolkafest.cz/", parse: events.bolkaFest },
 ];

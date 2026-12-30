@@ -66,3 +66,13 @@ test("every known band on a shared bill gets the concert, under the fuller title
     ["visaci", "Visací zámek + Guest", ["band", "club"]],
   ]);
 });
+
+test("hand-written concerts are listed, and marked once nobody has checked them for long", async () => {
+  const noted = { on: "2026-12-30", shows: [show(), show({ date: "2026-12-29" })] };
+  const fresh = await collect([], [band], null, page, at("2026-12-30T10:00:00Z"), noted);
+  assert.deepEqual(fresh.shows.map((s) => [s.date, s.bandId, s.sources]), [["2027-09-24", "visaci", ["noted"]]]);
+  assert.equal(fresh.sources[0]?.ok, true);
+  const old = await collect([], [band], fresh, page, at("2027-03-01T10:00:00Z"), noted);
+  assert.equal(old.sources[0]?.ok, false);
+  assert.equal(old.shows.length, 1);
+});
