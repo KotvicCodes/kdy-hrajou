@@ -8,6 +8,7 @@ import android.net.Uri
 import android.os.Build
 import android.os.PowerManager
 import android.provider.Settings
+import androidx.activity.compose.LocalActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -18,6 +19,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -85,16 +87,21 @@ fun AppScreen(model: MainModel) {
         NavigationBar {
             NavigationBarItem(tab == 0, { tab = 0 }, { Icon(painterResource(R.drawable.ic_ticket), null) }, label = { Text(stringResource(R.string.tab_shows)) })
             NavigationBarItem(tab == 1, { tab = 1 }, { Icon(painterResource(R.drawable.ic_bands), null) }, label = { Text(stringResource(R.string.tab_bands)) })
+            NavigationBarItem(tab == 2, { tab = 2 }, { Icon(painterResource(R.drawable.ic_info), null) }, label = { Text(stringResource(R.string.tab_info)) })
         }
     }) { padding ->
-        if (tab == 0) ShowsScreen(model, padding) { tab = 1 } else BandsScreen(model, padding)
+        when (tab) {
+            0 -> ShowsScreen(model, padding) { tab = 1 }
+            1 -> BandsScreen(model, padding)
+            else -> InfoScreen(model.feed, padding)
+        }
     }
 }
 
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun ShowsScreen(model: MainModel, padding: PaddingValues, chooseBands: () -> Unit) {
-    val matches = remember(model.feed, model.follows) { model.feed.showsFor(model.follows, LocalDate.now()) }
+    val matches = remember(model.feed, model.follows, model.today) { model.feed.showsFor(model.follows, model.today) }
     LazyColumn(Modifier.fillMaxSize().padding(padding)) {
         item { Title(stringResource(R.string.app_name)) }
         item { CheckedRow(model) }
@@ -175,6 +182,7 @@ private fun Empty(text: String, action: String, onClick: () -> Unit) = Column(Mo
 private fun AlertSetup() {
     if (!feedConnected) return
     val context = LocalContext.current
+    val activity = LocalActivity.current
     var allowed by remember { mutableStateOf(alertsAllowed(context)) }
     var unrestricted by remember { mutableStateOf(checksUnrestricted(context)) }
     LifecycleResumeEffect(Unit) {
@@ -184,15 +192,17 @@ private fun AlertSetup() {
     }
     val request = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         allowed = alertsAllowed(context)
-        if (!granted) context.startActivity(Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName))
+        // Android stops asking after a second refusal. Only the settings help then.
+        val canAskAgain = Build.VERSION.SDK_INT >= 33 && activity?.shouldShowRequestPermissionRationale(Manifest.permission.POST_NOTIFICATIONS) == true
+        if (!granted && !canAskAgain) openAlertSettings(context)
     }
     when {
         !allowed -> SetupCard(stringResource(R.string.alerts_off), stringResource(R.string.turn_on_alerts)) {
             if (Build.VERSION.SDK_INT >= 33) request.launch(Manifest.permission.POST_NOTIFICATIONS)
-            else context.startActivity(Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName))
+            else openAlertSettings(context)
         }
         !unrestricted -> SetupCard(stringResource(R.string.battery_text), stringResource(R.string.battery_allow)) {
-            context.startActivity(Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.fromParts("package", context.packageName, null)))
+            open(context, Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.fromParts("package", context.packageName, null)))
         }
     }
 }
@@ -208,19 +218,40 @@ private fun SetupCard(text: String, action: String, onClick: () -> Unit) = Colum
     Button(onClick) { Text(action) }
 }
 
+/** A band in the list. `site` is set when its own site is not read and people may want to look there. */
+private data class BandEntry(val name: String, val count: Int, val limited: Boolean, val site: String?)
+
 @Composable
 private fun BandsScreen(model: MainModel, padding: PaddingValues) {
     var query by rememberSaveable { mutableStateOf("") }
     val feed = model.feed
+    val today = model.today
     val wanted = normalize(query)
-    val followed = remember(model.follows) { model.follows.sortedBy(::normalize) }
-    val suggested = remember(feed, model.follows) {
-        val taken = model.follows.map(::normalize).toSet()
-        feed.bands.map { it.name }.filter { normalize(it) !in taken }.sortedBy(::normalize)
+    val read = remember(feed) { feed.sources.mapNotNull { it.bandId }.toSet() }
+    val catalogue = remember(feed, today) {
+        val counts = feed.counts(today)
+        feed.bands.sortedBy { normalize(it.name) }.associate { band ->
+            val limited = band.id !in read
+            normalize(band.name) to BandEntry(band.name, counts[band.id] ?: 0, limited, band.site.takeIf { limited && it.isNotEmpty() })
+        }
     }
-    fun matching(names: List<String>) = names.filter { wanted.isEmpty() || normalize(it).contains(wanted) }
+    fun entry(name: String) = catalogue[normalize(name)]?.copy(name = name)
+        ?: BandEntry(name, feed.showsFor(listOf(name), today).size, limited = true, site = null)
+    val followed = remember(catalogue, model.follows) { model.follows.sortedBy(::normalize).map(::entry) }
+    val (playing, quiet) = remember(catalogue, model.follows) {
+        val taken = model.follows.map(::normalize).toSet()
+        catalogue.filterKeys { it !in taken }.values.partition { it.count > 0 }
+    }
+    val typed = remember(feed, wanted, model.follows) {
+        if (wanted.isEmpty() || wanted in catalogue || model.follows.any { normalize(it) == wanted }) null else entry(query.trim())
+    }
+    fun matching(bands: List<BandEntry>) = bands.filter { wanted.isEmpty() || normalize(it.name).contains(wanted) }
+    fun follow(name: String) {
+        model.follow(name)
+        query = ""
+    }
 
-    LazyColumn(Modifier.fillMaxSize().padding(padding).imePadding()) {
+    LazyColumn(Modifier.fillMaxSize().padding(padding).consumeWindowInsets(padding).imePadding()) {
         item { Title(stringResource(R.string.tab_bands)) }
         item {
             OutlinedTextField(
@@ -229,43 +260,43 @@ private fun BandsScreen(model: MainModel, padding: PaddingValues) {
                 keyboardOptions = KeyboardOptions(KeyboardCapitalization.Words, autoCorrectEnabled = false, imeAction = ImeAction.Done),
             )
         }
-        if (wanted.isNotEmpty() && (followed + suggested).none { normalize(it) == wanted }) {
-            item(key = "typed") {
-                BandRow(feed, query.trim(), false) {
-                    model.follow(query)
-                    query = ""
-                }
-            }
-        }
-        bandList(feed, matching(followed), true) { model.unfollow(it) }
-        bandList(feed, matching(suggested), false) { model.follow(it); query = "" }
-        item { Coverage(feed) }
+        if (typed != null) item(key = "typed") { BandRow(typed, followed = false, details = true) { follow(typed.name) } }
+        bandList("followed", R.string.followed, matching(followed), true) { model.unfollow(it) }
+        bandList("playing", R.string.playing, matching(playing), false, ::follow)
+        bandList("quiet", R.string.quiet, matching(quiet), false, ::follow)
     }
 }
 
-private fun LazyListScope.bandList(feed: Feed, names: List<String>, followed: Boolean, onClick: (String) -> Unit) =
-    items(names, key = { normalize(it) }) { name -> BandRow(feed, name, followed) { onClick(name) } }
+private fun LazyListScope.bandList(section: String, title: Int, bands: List<BandEntry>, followed: Boolean, onClick: (String) -> Unit) {
+    if (bands.isEmpty()) return
+    item(key = section) {
+        Text(
+            stringResource(title), Modifier.padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 4.dp).semantics { heading() },
+            style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+    items(bands, key = { "$section|${normalize(it.name)}" }) { band -> BandRow(band, followed, details = followed) { onClick(band.name) } }
+}
 
 @Composable
-private fun BandRow(feed: Feed, name: String, followed: Boolean, onClick: () -> Unit) {
+private fun BandRow(band: BandEntry, followed: Boolean, details: Boolean, onClick: () -> Unit) {
     val context = LocalContext.current
-    val band = feed.bands.find { normalize(it.name) == normalize(name) }
-    val ownSite = feed.sources.find { it.bandId != null && it.bandId == band?.id }
-    val count = remember(feed, name) { feed.showsFor(listOf(name), LocalDate.now()).size }
     Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f).padding(end = 12.dp)) {
-            Text(name, style = MaterialTheme.typography.titleLarge)
-            Text(
-                when {
-                    count > 0 -> pluralStringResource(R.plurals.shows, count, count)
-                    ownSite == null -> stringResource(R.string.no_shows_clubs)
-                    else -> stringResource(R.string.no_shows)
-                },
-                style = MaterialTheme.typography.bodyMedium,
-            )
-            if (ownSite == null) {
+            Text(band.name, style = MaterialTheme.typography.titleLarge)
+            if (band.count > 0 || details) {
+                Text(
+                    when {
+                        band.count > 0 -> pluralStringResource(R.plurals.shows, band.count, band.count)
+                        band.limited -> stringResource(R.string.no_shows_clubs)
+                        else -> stringResource(R.string.no_shows)
+                    },
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+            }
+            if (details && band.limited) {
                 Text(stringResource(R.string.limited), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                if (band != null && band.site.isNotEmpty()) TextButton({ openLink(context, band.site) }, contentPadding = PaddingValues(0.dp)) {
+                if (band.site != null) TextButton({ openLink(context, band.site) }, contentPadding = PaddingValues(0.dp)) {
                     Text(stringResource(R.string.open_site))
                 }
             }
@@ -276,18 +307,46 @@ private fun BandRow(feed: Feed, name: String, followed: Boolean, onClick: () -> 
 }
 
 @Composable
-private fun Coverage(feed: Feed) = Column(Modifier.padding(16.dp), Arrangement.spacedBy(4.dp)) {
-    Text(stringResource(R.string.coverage), Modifier.semantics { heading() }, style = MaterialTheme.typography.titleMedium)
-    feed.sources.forEach { source ->
-        val since = source.lastOk?.let { formatDate(it.atZone(ZoneId.systemDefault()).toLocalDate()) }
-        Text(
-            if (source.ok || since == null) source.name else stringResource(R.string.source_stale, source.name, since),
-            style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
-        )
+private fun InfoScreen(feed: Feed, padding: PaddingValues) {
+    val context = LocalContext.current
+    LazyColumn(Modifier.fillMaxSize().padding(padding), contentPadding = PaddingValues(bottom = 16.dp)) {
+        item { Title(stringResource(R.string.tab_info)) }
+        item { InfoText(R.string.privacy_title, R.string.privacy) }
+        item {
+            InfoText(R.string.contact_title, R.string.contact)
+            TextButton({ openLink(context, "$PROJECT/issues") }, Modifier.padding(horizontal = 4.dp)) { Text(stringResource(R.string.contact_us)) }
+        }
+        item {
+            InfoText(R.string.version_title, R.string.version, BuildConfig.VERSION_NAME)
+            TextButton({ openLink(context, "$PROJECT/releases") }, Modifier.padding(horizontal = 4.dp)) { Text(stringResource(R.string.new_versions)) }
+        }
+        item { InfoText(R.string.coverage, R.string.coverage_text) }
+        items(feed.sources) { source ->
+            val since = source.lastOk?.let { formatDate(it.atZone(ZoneId.systemDefault()).toLocalDate()) }
+            Text(
+                if (source.ok || since == null) source.name else stringResource(R.string.source_stale, source.name, since),
+                Modifier.padding(horizontal = 16.dp, vertical = 2.dp),
+                style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
     }
-    Text(stringResource(R.string.privacy), Modifier.padding(top = 12.dp), style = MaterialTheme.typography.bodyMedium)
 }
 
-private fun openLink(context: Context, url: String) {
-    runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, url.toUri())) }
+@Composable
+private fun InfoText(title: Int, text: Int, vararg values: Any) =
+    Column(Modifier.padding(start = 16.dp, end = 16.dp, top = 16.dp), Arrangement.spacedBy(4.dp)) {
+        Text(stringResource(title), Modifier.semantics { heading() }, style = MaterialTheme.typography.titleMedium)
+        Text(stringResource(text, *values), style = MaterialTheme.typography.bodyMedium)
+    }
+
+private const val PROJECT = "https://github.com/KotvicCodes/kdy-hrajou"
+
+private fun openLink(context: Context, url: String) = open(context, Intent(Intent.ACTION_VIEW, url.toUri()))
+
+private fun openAlertSettings(context: Context) =
+    open(context, Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName))
+
+/** Some phones have no browser or lack a settings page. Then nothing happens. */
+private fun open(context: Context, intent: Intent) {
+    runCatching { context.startActivity(intent) }
 }
