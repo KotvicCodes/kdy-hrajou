@@ -11,12 +11,19 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import androidx.work.Configuration
 import java.time.Duration
 import java.time.Instant
+import java.time.LocalDate
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
-class App : Application() {
+class App : Application(), Configuration.Provider {
+    /** WorkManager starts on first use instead of through a start-up provider, so nothing depends on their order. */
+    override val workManagerConfiguration: Configuration get() = Configuration.Builder().build()
+
     override fun onCreate() {
         super.onCreate()
         createChannel(this)
@@ -29,6 +36,9 @@ class MainModel(private val app: Application) : AndroidViewModel(app) {
     var feed by mutableStateOf(store.feed())
         private set
     var follows by mutableStateOf(store.follows)
+        private set
+    /** Moves on when the app is opened again the next day. */
+    var today: LocalDate by mutableStateOf(LocalDate.now())
         private set
     var checking by mutableStateOf(false)
         private set
@@ -47,6 +57,7 @@ class MainModel(private val app: Application) : AndroidViewModel(app) {
 
     /** Picks up whatever a background check saved, then checks again when that is a day old. */
     fun resume() {
+        today = LocalDate.now()
         feed = store.feed()
         if (Duration.between(feed.generatedAt, Instant.now()) > Duration.ofHours(24)) check()
     }
@@ -63,7 +74,7 @@ class MainModel(private val app: Application) : AndroidViewModel(app) {
             } catch (_: Exception) {
                 true
             }
-            feed = store.feed()
+            feed = withContext(Dispatchers.IO) { store.feed() }
             checking = false
         }
     }

@@ -1,5 +1,5 @@
 import type { Band, Feed, RawShow, Show, Source, SourceStatus } from "./types.ts";
-import { cityKey, mentions, pragueToday } from "./text.ts";
+import { cityKey, headlines, mentions, normalize, pragueToday } from "./text.ts";
 
 /** How long an empty page is treated as a fault when the source used to list upcoming shows. */
 const EMPTY_GRACE_MS = 7 * 24 * 60 * 60 * 1000;
@@ -14,6 +14,12 @@ export interface Noted {
   shows: RawShow[];
 }
 
+/** Some places keep a cancelled concert listed and only say so in its title. */
+const CANCELLED = /\b(zruseno?|zrusena|zruseny|cancell?ed|canceled)\b/;
+
+/** Dates further ahead are typing errors or jokes. */
+const YEARS_AHEAD = 2;
+
 export type FetchPage = (url: string) => Promise<string>;
 
 /**
@@ -24,12 +30,13 @@ export async function collect(
   sources: Source[], bands: Band[], previous: Feed | null, fetchPage: FetchPage, now: Date, noted?: Noted,
 ): Promise<Feed> {
   const today = pragueToday(now);
+  const horizon = `${Number(today.slice(0, 4)) + YEARS_AHEAD}${today.slice(4)}`;
   const results = await Promise.all(sources.map(async (source) => {
     const before = previous?.sources.find((s) => s.id === source.id);
     const kept = (previous?.shows ?? []).filter((s) => s.sources.includes(source.id) && s.date >= today);
     let found: RawShow[] | null = null;
     try {
-      found = source.parse(await fetchPage(source.url), source.url, today).filter((s) => s.date >= today && s.title);
+      found = source.parse(await fetchPage(source.url), source.url, today).filter((s) => s.date >= today && s.date <= horizon && s.title && !CANCELLED.test(normalize(`${s.title} ${s.venue}`)));
     } catch {
       found = null;
     }
@@ -39,7 +46,7 @@ export async function collect(
     const ok = found !== null && !suspicious;
     const shows: Show[] = ok
       ? found!.flatMap((show) => perBand(show, source.id, bands, source.bandId))
-      : kept.map((show) => ({ ...show, sources: [source.id] }));
+      : kept.flatMap((show) => show.bandId ? [{ ...show, sources: [source.id] }] : perBand(show, source.id, bands));
     const status: SourceStatus = {
       id: source.id, name: source.name, ...(source.bandId && { bandId: source.bandId }),
       ok, lastOk: ok ? now.toISOString() : lastOk, count: shows.length,
@@ -68,27 +75,31 @@ export async function collect(
   };
 }
 
+function plays(title: string, band: Band): boolean {
+  return band.alone ? headlines(title, band.name) : mentions(title, band.name);
+}
+
 /** One entry for every catalogue band on the bill, so each can join what other sources say about it. */
 function perBand(show: RawShow, sourceId: string, bands: Band[], ownBandId?: string): Show[] {
-  const ids = new Set(bands.filter((band) => mentions(show.title, band.name)).map((band) => band.id));
+  const ids = new Set(bands.filter((band) => plays(show.title, band)).map((band) => band.id));
   if (ownBandId) ids.add(ownBandId);
   if (ids.size === 0) return [{ ...show, sources: [sourceId] }];
   return [...ids].map((bandId) => ({ ...show, bandId, sources: [sourceId] }));
 }
 
 /**
- * Joins the same band, day and city reported by several sources. Earlier sources win on wording,
+ * Joins the same band (or title, for bands outside the catalogue), day and city reported by several sources. Earlier sources win on wording,
  * unless a later one names more of the bands playing.
  */
 export function merge(shows: Show[], bands: Band[]): Show[] {
-  const billed = (title: string) => bands.filter((band) => mentions(title, band.name)).length;
+  const billed = (title: string) => bands.filter((band) => plays(title, band)).length;
   const merged = new Map<string, Show>();
-  shows.forEach((show, index) => {
-    const key = show.bandId ? `${show.bandId}|${show.date}|${cityKey(show.city)}` : `#${index}`;
+  for (const show of shows) {
+    const key = `${show.bandId ?? `#${normalize(show.title)}`}|${show.date}|${cityKey(show.city)}`;
     const existing = merged.get(key);
     if (!existing) {
       merged.set(key, { ...show });
-      return;
+      continue;
     }
     if (billed(show.title) > Math.max(1, billed(existing.title))) existing.title = show.title;
     existing.time ??= show.time;
@@ -96,7 +107,7 @@ export function merge(shows: Show[], bands: Band[]): Show[] {
     if (existing.time === undefined) delete existing.time;
     if (existing.tickets === undefined) delete existing.tickets;
     existing.sources = [...new Set([...existing.sources, ...show.sources])];
-  });
+  }
   return [...merged.values()].sort((a, b) =>
     a.date.localeCompare(b.date) || a.title.localeCompare(b.title, "cs") || a.city.localeCompare(b.city, "cs"));
 }

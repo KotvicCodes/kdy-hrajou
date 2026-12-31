@@ -4,16 +4,20 @@ import android.Manifest
 import android.app.Application
 import android.app.NotificationManager
 import androidx.test.core.app.ApplicationProvider
+import androidx.work.WorkInfo
+import androidx.work.WorkManager
 import com.sun.net.httpserver.HttpServer
 import java.io.IOException
 import java.net.InetSocketAddress
 import java.time.Instant
 import java.time.LocalDate
+import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
+import org.junit.Assume.assumeTrue
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -99,6 +103,30 @@ class AlertsTest {
         publish("Carcass" to soon)
         check()
         assertEquals(emptyList<String>(), titles())
+    }
+
+    /** Runs with -PfeedUrl only: without an address there is nothing to check. */
+    @Test fun `checks are scheduled when the app starts`() {
+        assumeTrue(feedConnected)
+        val work = WorkManager.getInstance(app).getWorkInfosForUniqueWork("check").get()
+        assertEquals(listOf(WorkInfo.State.ENQUEUED), work.map { it.state })
+        assertEquals(TimeUnit.HOURS.toMillis(8), work.single().periodicityInfo?.repeatIntervalMillis)
+    }
+
+    @Test fun `names without letters and repeats are not followed`() {
+        publish()
+        check()
+        listOf("", " ! ", "Carcass", "CARCASS").forEach { store.follow(it, store.feed()) }
+        assertEquals(setOf("Carcass"), store.follows)
+    }
+
+    @Test fun `a new download is used right away`() {
+        publish("Carcass" to soon)
+        check()
+        assertEquals(listOf("Carcass"), store.feed().shows.map { it.title })
+        publish("Bat" to soon)
+        check()
+        assertEquals(listOf("Bat"), store.feed().shows.map { it.title })
     }
 
     @Test fun `a broken or missing list never replaces the good one`() {

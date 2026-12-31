@@ -76,3 +76,29 @@ test("hand-written concerts are listed, and marked once nobody has checked them 
   assert.equal(old.sources[0]?.ok, false);
   assert.equal(old.shows.length, 1);
 });
+
+test("cancelled concerts and dates that are typing errors are left out", async () => {
+  const shows = [show(), show({ city: "Brno", title: "Visací zámek / ZRUŠENO" }), show({ city: "Zlín", venue: "zrušeno" }), show({ city: "Plzeň", date: "2035-01-01" })];
+  const feed = await collect([source("club", shows)], [band], null, page, at("2026-12-30T10:00:00Z"));
+  assert.deepEqual(feed.shows.map((s) => s.city), ["Ostrava"]);
+});
+
+test("a band whose name is common counts only when the title names it alone", async () => {
+  const lucie: Band = { id: "lucie", name: "Lucie", site: "", alone: true };
+  const shows = [show({ title: "Lucie Bílá" }), show({ title: "LUCIE", city: "Brno" })];
+  const feed = await collect([source("club", shows)], [lucie], null, page, at("2026-12-30T10:00:00Z"));
+  assert.deepEqual(feed.shows.map((s) => [s.title, s.bandId]).sort(), [["LUCIE", "lucie"], ["Lucie Bílá", undefined]]);
+});
+
+test("unknown bands listed by two sources appear once", async () => {
+  const other = { title: "Someone Else" };
+  const feed = await collect([source("a", [show(other)]), source("b", [show({ title: "SOMEONE ELSE" })])], [band], null, page, at("2026-12-30T10:00:00Z"));
+  assert.deepEqual(feed.shows.map((s) => s.sources), [["a", "b"]]);
+});
+
+test("a band added to the catalogue is recognised in shows kept from a failed source", async () => {
+  const sources = [source("club", [show()])];
+  const first = await collect(sources, [], null, page, at("2026-12-30T10:00:00Z"));
+  const second = await collect(sources, [band], first, down, at("2026-12-31T10:00:00Z"));
+  assert.equal(second.shows[0]?.bandId, "visaci");
+});

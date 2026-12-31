@@ -2,6 +2,7 @@ package cz.kdyhrajou.app
 
 import android.graphics.Bitmap
 import android.graphics.Canvas
+import android.graphics.drawable.AdaptiveIconDrawable
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithText
@@ -12,6 +13,7 @@ import androidx.compose.ui.test.performTextInput
 import androidx.lifecycle.ViewModelProvider
 import java.io.File
 import org.junit.After
+import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -57,6 +59,28 @@ class ScreensTest {
         rule.onNodeWithText("Koncerty").performClick()
         rule.onAllNodesWithText("Prago Union").onFirst().assertIsDisplayed()
         picture("4-concerts")
+    }
+
+    @Test fun `a band named like an internal key can be followed`() {
+        rule.onNodeWithText("Vybrat kapely").performClick()
+        listOf("typed", "followed", "quiet").forEach(::followTyped)
+        rule.onNodeWithText("Název kapely").performTextInput("ty")
+        rule.onNodeWithText("typed").assertIsDisplayed()
+    }
+
+    @Test fun `info says whom to write to`() {
+        rule.onNodeWithText("Info").performClick()
+        rule.onNodeWithText("Napsat na GitHubu").assertIsDisplayed()
+        picture("7-info")
+    }
+
+    @Test fun `the app has its own icon`() {
+        val icon = rule.activity.getDrawable(R.mipmap.ic_launcher) as AdaptiveIconDrawable
+        val bitmap = Bitmap.createBitmap(512, 512, Bitmap.Config.ARGB_8888)
+        icon.setBounds(0, 0, 512, 512)
+        icon.draw(Canvas(bitmap))
+        File("build/screens").apply { mkdirs() }.resolve("icon.png").outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
+        assertEquals("ticket", 0xFF1A1560.toInt(), bitmap.getPixel(160, 256))
     }
 
     @Test @Config(qualifiers = "cs-w360dp-h740dp-night-420dpi", fontScale = 1.3f)

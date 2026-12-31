@@ -22,8 +22,10 @@ export interface Show extends RawShow {
 export interface Band {
   id: string;
   name: string;
-  /** The band's own page, for people to open. */
+  /** The band's own page, for people to open. Empty when unknown. */
   site: string;
+  /** The name is too common to be trusted inside a longer one. Used by the collector only. */
+  alone?: boolean;
 }
 
 export interface Source {
