@@ -10,12 +10,29 @@ import type { Feed } from "./types.ts";
 // npm scripts always run in the collector folder.
 const output = resolve("../public/data/feed.json");
 
+/** Says why a site could not be read, so the daily run shows whether it refuses us or is down. */
+async function visit(url: string): Promise<Response> {
+  const host = new URL(url).hostname;
+  let response: Response;
+  try {
+    response = await fetch(url, {
+      headers: { "user-agent": "KdyHrajou/0.1 (non-commercial concert list, one visit a day)" },
+      signal: AbortSignal.timeout(30_000),
+    });
+  } catch (error) {
+    const { name, cause } = error as Error & { cause?: { code?: string } };
+    console.log(`${host}: ${cause?.code ?? name}`);
+    throw error;
+  }
+  if (!response.ok) {
+    console.log(`${host}: HTTP ${response.status}, ${response.headers.get("server") ?? "unknown server"}`);
+    throw new Error(`HTTP ${response.status}`);
+  }
+  return response;
+}
+
 async function fetchPage(url: string): Promise<string> {
-  const response = await fetch(url, {
-    headers: { "user-agent": "KdyHrajou/0.1 (non-commercial concert list, one visit a day)" },
-    signal: AbortSignal.timeout(30_000),
-  });
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const response = await visit(url);
   return decodePage(new Uint8Array(await response.arrayBuffer()), response.headers.get("content-type"));
 }
 
