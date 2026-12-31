@@ -23,6 +23,8 @@ class ConcertsTest {
         assertFalse(mentions("Batushka", "Bat"))
         assertFalse(mentions("Faith No More revival", "Faith No More"))
         assertTrue(mentions("Kabát revival + Kabát", "Kabát"))
+        assertFalse(mentions("A Tribute to Kabát", "Kabát"))
+        assertFalse(mentions("Kabát coverband", "Kabát"))
         assertFalse(mentions("Anything", " ! "))
     }
 
@@ -34,6 +36,20 @@ class ConcertsTest {
     @Test fun `two followed bands on one night make one entry`() {
         val found = feed(show("Prago Union + Carcass")).showsFor(listOf("Prago Union", "Carcass"), today)
         assertEquals(listOf(listOf("Carcass", "Prago Union")), found.map { it.bands })
+    }
+
+    @Test fun `a band from the catalogue is trusted to the collector, not looked up in titles`() {
+        val lucie = Band("lucie", "Lucie", "")
+        val feed = Feed(Instant.EPOCH, listOf(lucie), emptyList(), listOf(show("Lucie Bílá"), show("LUCIE", city = "Brno", bandId = "lucie")))
+        assertEquals(listOf("LUCIE"), feed.showsFor(listOf("Lucie"), today).map { it.show.title })
+        assertEquals(mapOf("lucie" to 1), feed.counts(today))
+    }
+
+    @Test fun `a shared bill repeated for each band is one concert with all followed bands`() {
+        val bands = listOf(visaci, Band("carcass", "Carcass", ""))
+        val title = "Visací zámek + Carcass + Hosts"
+        val feed = Feed(Instant.EPOCH, bands, emptyList(), listOf(show(title, bandId = "visaci"), show(title, bandId = "carcass")))
+        assertEquals(listOf(listOf("Carcass", "Hosts", "Visací zámek")), feed.showsFor(listOf("Visací zámek", "Hosts", "Carcass"), today).map { it.bands })
     }
 
     @Test fun `past concerts are hidden, today's is not`() {
