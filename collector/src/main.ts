@@ -2,7 +2,9 @@ import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { collect, NOTED_ID } from "./collect.ts";
 import { noted, notedOn } from "./noted.ts";
-import { bands, sources } from "./sources.ts";
+import { bands } from "./bands.ts";
+import { sources } from "./sources.ts";
+import { decodePage } from "./text.ts";
 import type { Feed } from "./types.ts";
 
 // npm scripts always run in the collector folder.
@@ -14,7 +16,7 @@ async function fetchPage(url: string): Promise<string> {
     signal: AbortSignal.timeout(30_000),
   });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  return response.text();
+  return decodePage(new Uint8Array(await response.arrayBuffer()), response.headers.get("content-type"));
 }
 
 async function readPrevious(): Promise<Feed | null> {

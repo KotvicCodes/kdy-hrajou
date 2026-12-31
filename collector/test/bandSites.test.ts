@@ -65,7 +65,59 @@ test("trisestry, udg and wohnout", () => {
   const ts = site.triSestry(`<div id="m-koncert-pec-2027-02-06"><i>19:00</i><strong>Pec pod Sněžkou</strong><span>PEC POD SNĚŽKOU , KLONDIKE</span><a href="/vstupenky/pec">Koupit</a></div>`, page)[0];
   assert.deepEqual([ts?.date, ts?.time, ts?.city, ts?.venue, ts?.tickets], ["2027-02-06", "19:00", "Pec pod Sněžkou", "KLONDIKE", "https://band.cz/vstupenky/pec"]);
   const u = site.udg(`<script type="application/ld+json">[{"@type":"MusicEvent","name":"UDG & POETIKA","startDate":"2027-04-02","location":{"name":"UDG & POETIKA / Litomyšl / MC Kotelna"}},{"@type":"MusicEvent","name":"UDG","startDate":"2027-02-12","location":{"name":"Jablonec nad Nisou, Jizerská 50"}}]</script>`, page);
-  assert.deepEqual(u.map((s) => [s.city, s.venue]), [["Litomyšl", "MC Kotelna"], ["Jablonec nad Nisou", "Jizerská 50"]]);
+  assert.deepEqual(u.map((s) => [s.title, s.city, s.venue]), [["UDG & POETIKA", "Litomyšl", "MC Kotelna"], ["UDG", "Jablonec nad Nisou", "Jizerská 50"]]);
   const w = site.wohnout(`<div class="one-data"><span class="date-text">Datum</span><span class="name-text">Místo</span></div><div class="one-data"><span class="date-text">2.4.2027</span><span class="name-text">Kladno - Black Road Cafe</span><span class="note-text">+ Vypsaná fiXa</span></div>`, page);
   assert.deepEqual(w.map((s) => [s.date, s.title, s.city, s.venue]), [["2027-04-02", "Wohnout + Vypsaná fiXa", "Kladno", "Black Road Cafe"]]);
+});
+
+/** Date, city, venue and time of the shows a parser finds. */
+const found = (parse: (html: string, page: string) => { date: string; city: string; venue: string; time?: string }[], html: string) =>
+  parse(html, page).map((s) => [s.date, s.city, s.venue, s.time]);
+const table = (...lines: string[][]) => `<table>${lines.map((cells) => `<tr>${cells.map((cell) => `<td>${cell}</td>`).join("")}</tr>`).join("")}</table>`;
+
+test("sites with a plain table", () => {
+  assert.deepEqual(found(site.buty, table(["Datum", "Město"], ["5.2.2027", "Brno", "Fléda", "20:00"])), [["2027-02-05", "Brno", "Fléda", "20:00"]]);
+  assert.deepEqual(found(site.krucipusk, table(["6.2.27", "Písek - CZ", "Divadlo"], ["7. 2. 2027", "Tábor", "Klub"])), [
+    ["2027-02-06", "Písek", "Divadlo", undefined], ["2027-02-07", "Tábor", "Klub", undefined]]);
+  assert.deepEqual(found(site.uzJsmeDoma, table(["5.3.2027", "19:30", "Teplice", "Knak"])), [["2027-03-05", "Teplice", "Knak", "19:30"]]);
+  assert.deepEqual(found(site.znouzectnost, table(["3.4.2027", "Boskovice", "fest - a long joke"], ["21.5.2027", "rezervovaný termín", ""])), [["2027-04-03", "Boskovice", "fest", undefined]]);
+});
+
+test("benjaming: weekends off are not concerts", () => {
+  const row = (text: string) => `<div class="listbox koncert"><div class="title">${text}</div></div>`;
+  assert.deepEqual(found(site.benjaming, row("28.8.2027 | Peklo - Hospoda (DE) | start 20:00 | Pivní fest") + row("4.9.2027 | Doma | Nehrajem!")), [
+    ["2027-08-28", "Peklo", "Hospoda (DE), Pivní fest", "20:00"]]);
+});
+
+test("dates written in words", () => {
+  assert.deepEqual(found(site.davidKoller, `<ul><li><div class="number number__date">26. březen<br>2027</div><h2>David Koller / Rock Café / Praha</h2></li></ul>`), [["2027-03-26", "Praha", "Rock Café", undefined]]);
+  assert.deepEqual(found(site.pragoUnion, `<h2>20. února 2027</h2><p>BRNO, Kabinet MÚZ; Prago Union + host <a href="/x">více</a></p><h2>Jindy</h2>`), [["2027-02-20", "Brno", "Kabinet MÚZ", undefined]]);
+  assert.deepEqual(found(site.insania, `<table class="calend"><tr><td class="date"><span class="day">5</span><span class="month">BŘEZEN</span> 027</td><td class="location">Brno - Melodka</td></tr></table>`), [["2027-03-05", "Brno", "Melodka", undefined]]);
+  assert.deepEqual(found(site.lenkaFilipova, `<div class="event"><div class="event-day"><span class="day">7.</span><span class="mon">Kvě</span><span class="year">2027</span></div><div class="time">19:00</div><div class="description">Zlín - Kongresové centrum</div></div>`), [["2027-05-07", "Zlín", "Kongresové centrum", "19:00"]]);
+});
+
+test("sites with marked up lists", () => {
+  assert.deepEqual(found(site.argema, `<div class="koncert"><div class="datum">28.05.2027</div><div class="cas">21:00</div><div class="mesto">Mladá Boleslav</div><div class="misto">Bolka</div></div>`), [["2027-05-28", "Mladá Boleslav", "Bolka", "21:00"]]);
+  assert.deepEqual(found(site.desmod, `<div class="dm-event"><time datetime="2027-04-01"></time><div class="dm-city">Nitra</div><div class="dm-venue">Hala</div></div>`), [["2027-04-01", "Nitra", "Hala", undefined]]);
+  const theme = `<div class="entry-event"><span class="start-date" content="2027-06-12T00:00"></span><span class="location">Písek</span><span class="venue">Kino - sál</span></div>`;
+  assert.deepEqual(found(site.harlej, theme), [["2027-06-12", "Písek", "Kino", undefined]]);
+  assert.equal(site.cechomor(theme, page)[0]?.title, "Čechomor");
+  assert.deepEqual(found(site.jelen, `<div class="koncert"><p>13.8.2027</p><div class="koncert_center">Třebívlice <span>Hudba na vinicích</span></div></div>`), [["2027-08-13", "Třebívlice", "Hudba na vinicích", undefined]]);
+  assert.deepEqual(found(site.marekZtraceny, `<div class="akce-item"><div class="date">9. 7. 2027</div><div class="akce-cas">20:00</div><div class="akce-misto">Jihlava</div><div class="akce-place-wrapper">Letní kino</div></div>`), [["2027-07-09", "Jihlava", "Letní kino", "20:00"]]);
+  assert.deepEqual(found(site.nohavica, `<div class="et_pb_row"><h4>8.3.2027</h4><h4>Opava, Divadlo</h4><p>v 19.00 hodin</p></div>`), [["2027-03-08", "Opava", "Divadlo", "19:00"]]);
+  assert.deepEqual(found(site.plihal, `<div class="event"><div class="event_date">9.3.2027</div><div class="event_time">19.30</div><div class="event_title">Olomouc</div><div class="event_location">Klub</div></div>`), [["2027-03-09", "Olomouc", "Klub", "19:30"]]);
+  assert.deepEqual(found(site.pokac, `<div class="jfmrow"><div class="col-33">10.3.2027</div><div class="col-33">Brno</div><div class="col-33">Sono</div></div>`), [["2027-03-10", "Brno", "Sono", undefined]]);
+  assert.deepEqual(found(site.zakazanyOvoce, `<article class="show"><time datetime="2027-04-24"></time><h3>Plzeň</h3><div class="show-location"><p>KD Šeříkovka · 20:00</p></div></article>`), [["2027-04-24", "Plzeň", "KD Šeříkovka", "20:00"]]);
+});
+
+test("smolik: cancelled concerts and broken data are skipped", () => {
+  const event = (city: string, status = "EventScheduled") => ({ startDate: "2027-02-10T19:00:00+01:00", eventStatus: `https://schema.org/${status}`, location: { name: "KD", address: { addressLocality: city } } });
+  const html = `<script type="application/ld+json">{x</script><script type="application/ld+json">${JSON.stringify({ "@graph": [event("Tachov"), event("Cheb", "EventCancelled"), {}] })}</script>`;
+  assert.deepEqual(found(site.jakubSmolik, html), [["2027-02-10", "Tachov", "KD", "19:00"]]);
+});
+
+test("a redesigned page yields nothing instead of failing", () => {
+  for (const [name, parse] of Object.entries(site)) {
+    assert.deepEqual(parse("<html><title>New</title><h2>Hi</h2><table><tr><td>a</td></tr></table></html>", page), [], name);
+  }
 });

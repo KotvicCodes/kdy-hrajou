@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { noted, notedOn } from "../src/noted.ts";
-import { bands, sources } from "../src/sources.ts";
+import { bands } from "../src/bands.ts";
+import { sources } from "../src/sources.ts";
 import { cityKey, isoDate, mentions } from "../src/text.ts";
 
 test("hand-written concerts are complete and name a known band", () => {
@@ -18,6 +19,6 @@ test("hand-written concerts are complete and name a known band", () => {
 });
 
 test("sites that forbid it are never read", () => {
-  const refused = /(^|\.)(ewafarna\.(com|pl)|vypsanafixa\.cz|majales\.cz|o2universum\.cz|o2arena\.cz|kostelecno\.cz|klondikeklub\.cz|goout\.net)$/;
+  const refused = /(^|\.)(ewafarna\.(com|pl)|vypsanafixa\.cz|majales\.cz|o2universum\.cz|o2arena\.cz|forumkarlin\.cz|metalfest\.cz|mastersofrock(cafe)?\.cz|kostelecno\.cz|klondikeklub\.cz|goout\.net)$/;
   for (const source of sources) assert.doesNotMatch(new URL(source.url).hostname, refused);
 });

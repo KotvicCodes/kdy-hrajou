@@ -1,6 +1,6 @@
 import * as cheerio from "cheerio";
 import type { RawShow } from "./types.ts";
-import { cleanUrl, isoDate, squash, unshout } from "./text.ts";
+import { cleanUrl, isoDate, monthNumber, squash, unshout } from "./text.ts";
 
 /** Parsers for bands' own sites. Every show on such a page belongs to that band. */
 
@@ -211,5 +211,181 @@ export const udg = (html: string, page: string): RawShow[] =>
       ? { city: parts.at(-2)!, venue: parts.at(-1)! } : place(where, /, /);
     if (!/^\d{4}-\d\d-\d\d$/.test(date) || !city) return [];
     const tickets = cleanUrl(event["offers"]?.url, page);
-    return [{ date, title: squash(String(event["name"])), city, venue, url: page, ...(tickets && { tickets }) }];
+    const title = parts.length >= 3 ? parts.slice(0, -2).join(", ") : squash(String(event["name"]));
+    return [{ date, title, city, venue, url: page, ...(tickets && { tickets }) }];
+  });
+
+/** Cell texts of a table row or a grid row. */
+const texts = ($: Doc, cells: Row): string[] => cells.toArray().map((el) => squash($(el).text()));
+
+/** Reads "20. února 2027" and "26. březen 2027". */
+function wordyDate(text: string): string | undefined {
+  const [, d, month = "", y] = text.match(/(\d{1,2})\.\s*(\p{L}+)\s+(\d{4})/u) ?? [];
+  return isoDate(Number(y), monthNumber(month), Number(d));
+}
+
+export const argema = (html: string, page: string): RawShow[] =>
+  rows(html, ".koncert", ($, row) => ({
+    date: czechDate(row.find(".datum").text()), time: clock(squash(row.find(".cas").text())), title: "Argema",
+    city: squash(row.find(".mesto").text()), venue: squash(row.find(".misto").text()),
+    url: cleanUrl(row.find(".detail a").attr("href"), page) ?? page, tickets: cleanUrl(row.find(".sdilet a").attr("href"), page),
+  }));
+
+export const benjaming = (html: string, page: string): RawShow[] =>
+  rows(html, ".listbox.koncert", ($, row) => {
+    const [date = "", where = "", ...rest] = squash(row.find(".title").first().text()).split("|").map(squash);
+    const start = rest.find((part) => part.startsWith("start"));
+    const [city = "", ...venue] = where.split(" - ");
+    // Weekends away are listed as "Nehrajem!", and "(DE)" marks concerts abroad.
+    const off = rest.some((part) => /nehraj/i.test(part)) || /\d\.\s*-/.test(date);
+    return {
+      date: off ? undefined : czechDate(date), time: clock(start ?? ""), title: "Benjaming's Clan", city: city.replace(/ \([A-Z]{2}\)$/, ""),
+      venue: [...venue, ...rest.filter((part) => part !== start)].join(", "), url: page,
+    };
+  });
+
+export const buty = (html: string, page: string): RawShow[] =>
+  rows(html, "tr:has(td)", ($, row) => {
+    const [date = "", city = "", venue = "", time = ""] = texts($, row.find("td"));
+    return { date: czechDate(date), time: clock(time), title: "Buty", city, venue, url: cleanUrl(row.find("a[href^='/concerts/']").attr("href"), page) ?? page };
+  });
+
+export const davidKoller = (html: string, page: string): RawShow[] =>
+  rows(html, "li:has(.number__date)", ($, row) => {
+    const when = row.find(".number");
+    when.find("br").replaceWith(" ");
+    const parts = squash(row.find("h2").text()).split(" / ");
+    return {
+      date: wordyDate(squash(when.text())), title: "David Koller", city: parts.length > 1 ? parts.at(-1)! : "", venue: parts.slice(1, -1).join(", "),
+      url: page, tickets: cleanUrl(row.find("a.ticket").attr("href"), page),
+    };
+  });
+
+export const desmod = (html: string, page: string): RawShow[] =>
+  rows(html, ".dm-event", ($, row) => ({
+    date: row.find("time").attr("datetime"), title: "Desmod", city: squash(row.find(".dm-city").text()), venue: squash(row.find(".dm-venue").text()),
+    url: page, tickets: cleanUrl(row.find("a.dm-ticket").attr("href"), page),
+  }));
+
+/** Harlej and Čechomor use the same theme. Its times are unreliable, so only the day is taken. */
+const themeEvents = (title: string) => (html: string, page: string): RawShow[] =>
+  rows(html, ".entry-event", ($, row) => ({
+    date: row.find(".start-date").attr("content")?.match(/^\d{4}-\d\d-\d\d/)?.[0], title,
+    city: squash(row.find(".location").first().text()), venue: squash(row.find(".venue").first().text()).split(" - ")[0] ?? "",
+    url: cleanUrl(row.find("a.event-link-mask").attr("href"), page) ?? page,
+  }));
+export const harlej = themeEvents("Harlej");
+export const cechomor = themeEvents("Čechomor");
+
+export const insania = (html: string, page: string): RawShow[] =>
+  rows(html, "table.calend", ($, row) => {
+    const month = squash(row.find(".month").text());
+    const day = squash(row.find(".day").text());
+    // The page prints the year without its first digit, as "027".
+    const year = squash(row.find(".date").text()).match(/\D(?:2?0)?(\d\d)$/)?.[1];
+    return {
+      date: isoDate(2000 + Number(year), monthNumber(month), Number(day)), title: "Insania", ...place(row.find(".location").text(), / - /),
+      url: page, tickets: cleanUrl(row.find(".link a").attr("href"), page),
+    };
+  });
+
+export const jakubSmolik = (html: string, page: string): RawShow[] => {
+  const $ = cheerio.load(html);
+  const events = $("script[type='application/ld+json']").toArray().flatMap((el) => {
+    try {
+      return [JSON.parse($(el).text())["@graph"]].flat();
+    } catch {
+      return [];
+    }
+  });
+  return events.flatMap((event) => {
+    const [, date, time] = String(event?.["startDate"]).match(/^(\d{4}-\d\d-\d\d)T(\d\d:\d\d)/) ?? [];
+    const city = squash(String(event?.location?.address?.addressLocality ?? ""));
+    if (!date || !time || !city || /Cancelled$/.test(String(event["eventStatus"]))) return [];
+    return [{ date, time, title: "Jakub Smolík", city, venue: squash(String(event.location.name ?? "")), url: page }];
+  });
+};
+
+export const jelen = (html: string, page: string): RawShow[] =>
+  rows(html, ".koncert", ($, row) => {
+    const where = row.find(".koncert_center");
+    const venue = squash(where.find("span").text());
+    where.find("span").remove();
+    return { date: czechDate(row.find("p").first().text()), title: "Jelen", city: squash(where.text()), venue, url: cleanUrl(row.find("a").attr("href"), page) ?? page };
+  });
+
+export const krucipusk = (html: string, page: string): RawShow[] =>
+  rows(html, "tr:has(td)", ($, row) => {
+    const [date = "", where = "", venue = ""] = texts($, row.find("td"));
+    const [, d, m, y] = date.match(/^(\d{1,2})\.\s?(\d{1,2})\.\s?(?:20)?(\d\d)$/) ?? [];
+    return { date: isoDate(2000 + Number(y), Number(m), Number(d)), title: "Krucipüsk", city: where.split(" - ")[0] ?? "", venue, url: page };
+  });
+
+export const lenkaFilipova = (html: string, page: string): RawShow[] =>
+  rows(html, ".event:has(.event-day)", ($, row) => {
+    const part = (name: string) => squash(row.find(`.event-day .${name}`).text());
+    const [city = "", ...venue] = squash(row.find(".description").first().text()).split(" - ");
+    return {
+      date: isoDate(Number(part("year")), monthNumber(part("mon")), parseInt(part("day"), 10)), time: clock(squash(row.find(".time").text())),
+      title: "Lenka Filipová", city: squash(row.find(".text-secondary").first().text()) || city, venue: venue.join(", "),
+      url: page, tickets: cleanUrl(row.find(".tickets a").attr("href"), page),
+    };
+  });
+
+export const marekZtraceny = (html: string, page: string): RawShow[] =>
+  rows(html, ".akce-item", ($, row) => ({
+    date: czechDate(row.find(".date").first().text()), time: clock(squash(row.find(".akce-cas").text())), title: "Marek Ztracený",
+    city: squash(row.find(".akce-misto").text()), venue: squash(row.find(".akce-place-wrapper").text()),
+    url: cleanUrl(row.find("a.link-overflow").attr("href"), page) ?? page,
+  }));
+
+export const nohavica = (html: string, page: string): RawShow[] =>
+  rows(html, ".et_pb_row", ($, row) => {
+    const [date = "", where = ""] = texts($, row.find("h4"));
+    const [, h, m] = squash(row.find("p").first().text()).match(/(\d{1,2})\.(\d\d) hodin/) ?? [];
+    return { date: czechDate(date), time: h && m && `${h.padStart(2, "0")}:${m}`, title: "Jaromír Nohavica", ...place(where, /, /), url: page };
+  });
+
+export const plihal = (html: string, page: string): RawShow[] =>
+  rows(html, ".event", ($, row) => ({
+    date: czechDate(row.find(".event_date").text()), time: clock(squash(row.find(".event_time").text()).replace(/(\d)\.(\d\d)$/, "$1:$2")), title: "Karel Plíhal",
+    city: squash(row.find(".event_title").text()), venue: squash(row.find(".event_location").text()), url: page,
+  }));
+
+export const pokac = (html: string, page: string): RawShow[] =>
+  rows(html, ".jfmrow", ($, row) => {
+    const [date = "", city = "", venue = ""] = texts($, row.find(".col-33"));
+    return { date: czechDate(date), title: "Pokáč", city, venue, url: page, tickets: cleanUrl(row.find("a.listky").attr("href"), page) };
+  });
+
+/** A heading with the date, then "CITY, venue; who plays" with a link. */
+export const pragoUnion = (html: string, page: string): RawShow[] =>
+  rows(html, "h2", ($, row) => {
+    const body = row.next("p");
+    const url = cleanUrl(body.find("a").attr("href"), page) ?? page;
+    body.find("a").remove();
+    const [where = "", ...who] = squash(body.text()).split(";");
+    return { date: wordyDate(squash(row.text())), title: squash(who.join(";")) || "Prago Union", ...place(where, /, /), url };
+  });
+
+export const uzJsmeDoma = (html: string, page: string): RawShow[] =>
+  rows(html, "tr:has(td)", ($, row) => {
+    const [date = "", time = "", city = "", venue = ""] = texts($, row.find("td"));
+    return { date: czechDate(date), time: clock(time), title: "Už jsme doma", city, venue, url: cleanUrl(row.find("a").attr("href"), page) ?? page };
+  });
+
+export const zakazanyOvoce = (html: string, page: string): RawShow[] =>
+  rows(html, "article.show", ($, row) => {
+    const [venue = "", time = ""] = squash(row.find(".show-location p").first().text()).split(" · ");
+    return {
+      date: row.find("time").attr("datetime"), time: clock(time), title: "zakázanÝovoce", city: squash(row.find("h3").text()), venue,
+      url: cleanUrl(row.find(".show-actions a").first().attr("href"), page) ?? page,
+    };
+  });
+
+export const znouzectnost = (html: string, page: string): RawShow[] =>
+  rows(html, "tr:has(td)", ($, row) => {
+    // The last cell runs on with guests and jokes after the place.
+    const [date = "", city = "", place = ""] = texts($, row.find("td"));
+    return { date: /rezervovan/i.test(city) ? undefined : czechDate(date), title: "Znouzectnost", city, venue: place.split(/ - |: /)[0] ?? "", url: page };
   });

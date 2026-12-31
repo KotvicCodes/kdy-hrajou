@@ -1,37 +1,17 @@
 import * as cheerio from "cheerio";
 import * as site from "./bandSites.ts";
 import * as events from "./eventSites.ts";
-import type { Band, RawShow, Source } from "./types.ts";
+import { bands } from "./bands.ts";
+import type { RawShow, Source } from "./types.ts";
 import { cleanUrl, isoDate, squash } from "./text.ts";
 
 /**
  * Before adding a source, read its robots.txt, terms and page footer. Only names, dates, places and
  * links are taken, never descriptions or images. Read and turned down, because they forbid reuse or
  * automated reading: ewafarna.com and ewafarna.pl, vypsanafixa.cz, majales.cz, o2universum.cz,
- * o2arena.cz and kostelecno.cz. klondikeklub.cz refuses to show its robots.txt.
+ * o2arena.cz, forumkarlin.cz, metalfest.cz, mastersofrock.cz and
+ * kostelecno.cz. klondikeklub.cz refuses to show its robots.txt.
  */
-
-export const bands: Band[] = [
-  { id: "visaci-zamek", name: "Visací zámek", site: "https://visaci.cz/koncerty" },
-  { id: "dark-gamballe", name: "Dark Gamballe", site: "https://www.darkgamballe.cz/dg-koncerty/" },
-  { id: "rybicky-48", name: "Rybičky 48", site: "https://rybicky48.cz/koncerty/" },
-  { id: "chinaski", name: "Chinaski", site: "https://chinaski.cz/koncerty/" },
-  { id: "divokej-bill", name: "Divokej Bill", site: "https://divokejbill.cz/koncerty" },
-  { id: "dymytry", name: "Dymytry", site: "https://www.dymytry.cz/koncerty/" },
-  { id: "horkyze-slize", name: "Horkýže Slíže", site: "https://www.horkyzeslize.sk/koncerty/" },
-  { id: "ine-kafe", name: "Iné Kafe", site: "https://inekafe.sk/koncerty" },
-  { id: "krystof", name: "Kryštof", site: "https://www.krystof.net/koncerty/" },
-  { id: "sto-zvirat", name: "Sto zvířat", site: "https://www.stozvirat.cz/index.php?lang=cze&page=koncerty" },
-  { id: "tata-bojs", name: "Tata Bojs", site: "https://tatabojs.cz/" },
-  { id: "tomas-klus", name: "Tomáš Klus", site: "https://www.tomasklus.cz/koncerty-vstupenky" },
-  { id: "tri-sestry", name: "Tři sestry", site: "https://trisestry.cz/koncerty" },
-  { id: "udg", name: "UDG", site: "https://udg.cz/" },
-  { id: "wohnout", name: "Wohnout", site: "https://www.wohnout.cz/koncerty" },
-  // Their terms forbid reusing the site without consent, so they are linked and never read. Halls,
-  // festivals and noted.ts supply their concerts.
-  { id: "ewa-farna", name: "Ewa Farna", site: "https://ewafarna.com/koncerty/" },
-  { id: "vypsana-fixa", name: "Vypsaná fiXa", site: "https://vypsanafixa.cz/koncerty" },
-];
 
 function asArray(value: unknown): unknown[] {
   return Array.isArray(value) ? value : value == null ? [] : [value];
@@ -132,6 +112,26 @@ export const sources: Source[] = [
   ownSite("tri-sestry", site.triSestry),
   ownSite("udg", site.udg),
   ownSite("wohnout", site.wohnout),
+  ownSite("argema", site.argema),
+  ownSite("benjaming-s-clan", site.benjaming),
+  ownSite("buty", site.buty),
+  ownSite("cechomor", site.cechomor),
+  ownSite("david-koller", site.davidKoller),
+  ownSite("desmod", site.desmod),
+  ownSite("harlej", site.harlej),
+  ownSite("insania", site.insania),
+  ownSite("jakub-smolik", site.jakubSmolik),
+  ownSite("jaromir-nohavica", site.nohavica),
+  ownSite("jelen", site.jelen),
+  ownSite("karel-plihal", site.plihal),
+  ownSite("krucipusk", site.krucipusk),
+  ownSite("lenka-filipova", site.lenkaFilipova),
+  ownSite("marek-ztraceny", site.marekZtraceny),
+  ownSite("pokac", site.pokac),
+  ownSite("prago-union", site.pragoUnion),
+  ownSite("uz-jsme-doma", site.uzJsmeDoma),
+  ownSite("zakazanyovoce", site.zakazanyOvoce),
+  ownSite("znouzectnost", site.znouzectnost),
   { id: "barrak", name: "Barrák, Ostrava", url: "https://www.barrak-club.cz/cz", parse: jsonLd("Barrák", "Ostrava") },
   { id: "meetfactory", name: "MeetFactory, Praha", url: "https://www.meetfactory.cz/cs/program/hudba", parse: jsonLd("MeetFactory", "Praha") },
   { id: "kabinet-muz", name: "Kabinet MÚZ, Brno", url: "https://www.kabinetmuz.cz/program", parse: kabinet },
@@ -143,4 +143,21 @@ export const sources: Source[] = [
   { id: "vysocina-fest", name: "Vysočina Fest, Jihlava", url: "https://www.vysocinafest.cz/lineup", parse: events.vysocinaFest },
   { id: "lazo-plazo", name: "Lážo Plážo Fest, Otrokovice", url: "https://lazoplazofest.cz/cs/program.html", parse: events.lazoPlazo },
   { id: "bolka-fest", name: "Bolka Fest, Mladá Boleslav", url: "https://www.bolkafest.cz/", parse: events.bolkaFest },
+  { id: "fource", name: "Fource, pořadatel", url: "https://fource.cz/", parse: events.fource },
+  { id: "lucerna-music-bar", name: "Lucerna Music Bar, Praha", url: "https://musicbar.cz/cs/program", parse: events.lucernaMusicBar },
+  { id: "rock-cafe", name: "Rock Café, Praha", url: "https://rockcafe.cz/cs/program/", parse: events.rockCafe },
+  { id: "akropolis", name: "Palác Akropolis, Praha", url: "https://palacakropolis.cz/work/33298", parse: events.akropolis },
+  { id: "modra-vopice", name: "Modrá Vopice, Praha", url: "https://www.modravopice.cz/", parse: events.modraVopice },
+  { id: "malostranska-beseda", name: "Malostranská beseda, Praha", url: "https://www.malostranska-beseda.cz/club/program", parse: events.malostranskaBeseda },
+  { id: "sono", name: "Sono, Brno", url: "https://www.sono.cz/program/", parse: events.sono },
+  { id: "fleda", name: "Fléda, Brno", url: "https://www.fleda.cz/program", parse: events.fleda },
+  { id: "melodka", name: "Melodka, Brno", url: "https://melodka.cz/program/", parse: events.melodka },
+  { id: "serikovka", name: "Šeříkovka, Plzeň", url: "https://www.serikovka.cz/", parse: events.serikovka },
+  { id: "buena-vista", name: "Buena Vista Club, Plzeň", url: "https://www.buenavistaclub.cz/program-klubu.aspx", parse: events.buenaVista },
+  { id: "rock-for-people", name: "Rock for People, Hradec Králové", url: "https://rockforpeople.cz/lineup/", parse: events.rockForPeople },
+  { id: "beats-for-love", name: "Beats for Love, Ostrava", url: "https://www.b4l.cz/lineup/", parse: events.beatsForLove },
+  { id: "mighty-sounds", name: "Mighty Sounds, Tábor", url: "https://www.mightysounds.cz/", parse: events.mightySounds },
+  { id: "brutal-assault", name: "Brutal Assault, Jaroměř", url: "https://brutalassault.cz/en", parse: events.brutalAssault },
+  { id: "jamrock", name: "JamRock, Letohrad", url: "https://jamrock.cz/", parse: events.jamRock },
+  { id: "votvirak", name: "Votvírák, Mikulov", url: "https://www.votvirak.cz/", parse: events.votvirak },
 ];

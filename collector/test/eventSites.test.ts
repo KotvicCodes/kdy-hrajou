@@ -50,7 +50,40 @@ test("bolka fest: repeated headings count once, headings outside a day are ignor
 });
 
 test("a redesigned page yields nothing instead of failing", () => {
-  for (const parse of [events.stoun, events.milevsko, events.labut, events.vysocinaFest, events.lazoPlazo, events.bolkaFest]) {
-    assert.deepEqual(parse("<html><title>New</title><h2>Hi</h2></html>", page, today), []);
+  for (const [name, parse] of Object.entries(events)) {
+    assert.deepEqual(parse("<html><title>New</title><h2>Hi</h2></html>", page, today), [], name);
   }
+});
+
+const found = (parse: (html: string, page: string, today: string) => { date: string; title: string; venue: string; time?: string }[], html: string) =>
+  parse(html, page, today).map((s) => [s.date, s.title, s.venue, s.time]);
+
+test("halls", () => {
+  assert.deepEqual(events.fource(`<article><a href="/e/1"><time datetime="2027-02-05T00:00"></time><h3>Hollywood Undead</h3><p>x</p><p>O2 universum, Praha</p></a></article><article><time datetime="2027-02-06"></time><h3>No place</h3><p>TBA</p></article>`, page), [
+    { date: "2027-02-05", title: "Hollywood Undead", city: "Praha", venue: "O2 universum", url: "https://hall.cz/e/1" }]);
+  // 18:00 UTC in summer is 20:00 in Prague.
+  assert.deepEqual(found(events.lucernaMusicBar, `<a class="program-item" data-timestamp="${Date.UTC(2027, 5, 1, 18) / 1000}" href="/a"><p>Mig 21</p></a>`), [["2027-06-01", "Mig 21", "Lucerna Music Bar", "20:00"]]);
+  const rock = (type: string) => `<a class="list-item" href="/a"><span class="date">5. 2. 2027 | 19:30</span><span class="type">${type}</span><h2>Houba</h2></a>`;
+  assert.deepEqual(found(events.rockCafe, rock("Hudba") + rock("Divadlo")), [["2027-02-05", "Houba", "Rock Café", "19:30"]]);
+  assert.deepEqual(found(events.sono, `<div class="event-future"><div class="event-item"><span class="date">14. 4. 2027</span><h2>Mňága a Žďorp</h2></div></div><div class="event-item"><span class="date">1. 4. 2027</span><h2>Past</h2></div>`), [["2027-04-14", "Mňága a Žďorp", "Sono", undefined]]);
+  assert.deepEqual(found(events.fleda, `<ul><li><time datetime="2027-02-11 20:00"></time><h3><a href="/v">Vltava</a></h3></li></ul>`), [["2027-02-11", "Vltava", "Fléda", "20:00"]]);
+  assert.deepEqual(found(events.melodka, `<div class="panel"><a href="/program/akce/05-03-2027-insania">Insania</a></div>`), [["2027-03-05", "Insania", "Melodka", undefined]]);
+  assert.deepEqual(found(events.serikovka, `<a class="mod-articles-link" href="/a">13.2.2027 / Michal Horák & Poletíme?</a>`), [["2027-02-13", "Michal Horák & Poletíme?", "Šeříkovka", undefined]]);
+  assert.deepEqual(found(events.buenaVista, `<div><h2 class="nadpis">Totální nasazení</h2><h4 class="podnadpis">20. 2. 2027</h4></div>`), [["2027-02-20", "Totální nasazení", "Buena Vista Club", undefined]]);
+  assert.deepEqual(found(events.akropolis, `<div id="2027-03-13"><a href="?event_id=5"><span class="banner_popup_title">Mucha</span></a></div>`), [["2027-03-13", "Mucha", "Palác Akropolis", undefined]]);
+  assert.deepEqual(found(events.malostranskaBeseda, `<div class="border-after"><div class="text-uppercase"><b>pá</b> 5. 2. 2027 20:30</div><h4>Vltava</h4></div><div class="border-after"><div class="text-uppercase"><b>so</b> 6. 2. 2027</div><h4>Klub zadán</h4></div>`), [["2027-02-05", "Vltava", "Malostranská beseda", "20:30"]]);
+});
+
+test("modra vopice: cancelled concerts are skipped", () => {
+  const event = (status: string) => `<div class="eventon_list_event"><div class="evo_event_schema"><a href="https://v.cz/1"></a><meta itemprop="startDate" content="2027-2-5T19:00+1:00"><meta itemprop="eventStatus" content="https://schema.org/${status}"></div><span class="evcal_event_title">Doga</span></div>`;
+  assert.deepEqual(found(events.modraVopice, event("EventScheduled") + event("EventCancelled")), [["2027-02-05", "Doga", "Modrá Vopice", "19:00"]]);
+});
+
+test("festivals", () => {
+  assert.deepEqual(found(events.rockForPeople, `<a class="card--lineup" href="/a"><h3>Muse<sup>UK</sup></h3><div class="card__hidden">Pátek 4. 6.</div></a><a class="card--lineup"><h3>Old</h3><div class="card__hidden">Pondělí 4. 6.</div></a>`), [["2027-06-04", "Muse", "Rock for People", undefined]]);
+  assert.deepEqual(found(events.beatsForLove, `<div class="interpreti-den"><span class="date">2. 7. 2027</span><h3>Calin (CZ)</h3></div>`), [["2027-07-02", "Calin", "Beats for Love", undefined]]);
+  assert.deepEqual(found(events.jamRock, `<div class="artist-grid"><article><time datetime="2027-07-02"></time><h3>Harlej</h3></article><article><h3>Someday</h3></article></div>`), [["2027-07-02", "Harlej", "JamRock", undefined]]);
+  assert.deepEqual(found(events.votvirak, `<div class="hero-date"><time datetime="2027-07-31"></time></div><ul class="hero-artists"><li>Renne Dang</li></ul>`), [["2027-07-31", "Renne Dang", "Votvírák Warm Up", undefined]]);
+  assert.deepEqual(found(events.mightySounds, `<p>25. – 27. 6. 2027</p><article class="band"><h2>Madball</h2></article>`), [["2027-06-25", "Madball", "Mighty Sounds, 25. až 27. 6., den ještě není známý", undefined]]);
+  assert.deepEqual(found(events.brutalAssault, `<a href="/band/emperor">Emperor</a>`), [["2027-08-04", "Emperor", "Brutal Assault, 4. až 7. 8., den ještě není známý", undefined]]);
 });
