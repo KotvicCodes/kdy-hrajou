@@ -1,6 +1,7 @@
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
-import { collect } from "./collect.ts";
+import { collect, NOTED_ID } from "./collect.ts";
+import { noted, notedOn } from "./noted.ts";
 import { bands, sources } from "./sources.ts";
 import type { Feed } from "./types.ts";
 
@@ -25,11 +26,11 @@ async function readPrevious(): Promise<Feed | null> {
   }
 }
 
-const feed = await collect(sources, bands, await readPrevious(), fetchPage, new Date());
+const feed = await collect(sources, bands, await readPrevious(), fetchPage, new Date(), { on: notedOn, shows: noted });
 await mkdir(dirname(output), { recursive: true });
 await writeFile(`${output}.tmp`, `${JSON.stringify(feed, null, 1)}\n`);
 await rename(`${output}.tmp`, output);
 
 for (const s of feed.sources) console.log(`${s.ok ? "ok    " : "FAILED"} ${s.id}: ${s.count}`);
 console.log(`${feed.shows.length} shows`);
-if (feed.sources.every((s) => !s.ok)) process.exitCode = 1;
+if (feed.sources.every((s) => !s.ok || s.id === NOTED_ID)) process.exitCode = 1;

@@ -19,8 +19,8 @@
     <string name="follow">Sledovat</string>
     <string name="unfollow">Nesledovat</string>
     <string name="no_shows">Žádné koncerty</string>
-    <string name="no_shows_clubs">V klubech, které čteme, nic není</string>
-    <string name="limited">Web téhle kapely nečteme, takže se dozvíš jen o koncertech v klubech uvedených níže.</string>
+    <string name="no_shows_clubs">Na místech, která čteme, nic není</string>
+    <string name="limited">Web téhle kapely nečteme. Koncerty bereme z míst a oznámení uvedených níže, takže některé můžou chybět.</string>
     <string name="open_site">Otevřít koncerty kapely</string>
     <string name="coverage">Kde hledáme</string>
     <string name="source_stale">%1$s (nenačteno od %2$s)</string>

@@ -60,3 +60,12 @@ export function isoDate(year: number, month: number, day: number): string | unde
 export function pragueToday(now: Date): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Prague" }).format(now);
 }
+
+const SMALL_WORDS = new Set(["nad", "pod", "na", "u", "v", "ve", "při", "pri", "a"]);
+
+/** Turns "ÚSTÍ NAD LABEM" into "Ústí nad Labem" and leaves normally written names alone. */
+export function unshout(name: string): string {
+  if (name !== name.toUpperCase()) return name;
+  return name.toLowerCase().replace(/\p{L}+/gu, (word, at: number) =>
+    at > 0 && SMALL_WORDS.has(word) ? word : word[0]!.toUpperCase() + word.slice(1));
+}

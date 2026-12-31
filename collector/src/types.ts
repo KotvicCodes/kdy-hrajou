@@ -32,7 +32,8 @@ export interface Source {
   url: string;
   /** Set when the source is a band's own site: every show is that band's. */
   bandId?: string;
-  parse: (html: string, pageUrl: string) => RawShow[];
+  /** `today` is the date in Czechia, for pages that leave out the year. */
+  parse: (body: string, pageUrl: string, today: string) => RawShow[];
 }
 
 export interface SourceStatus {

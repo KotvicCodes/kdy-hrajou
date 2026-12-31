@@ -20,8 +20,8 @@
     <string name="follow">Follow</string>
     <string name="unfollow">Unfollow</string>
     <string name="no_shows">No concerts listed</string>
-    <string name="no_shows_clubs">No concerts at the clubs we read</string>
-    <string name="limited">We do not read this band\'s own site, so you only hear about concerts at the clubs below.</string>
+    <string name="no_shows_clubs">No concerts at the places we read</string>
+    <string name="limited">We do not read this band\'s own site. Its concerts come from the places and announcements below, so some may be missing.</string>
     <string name="open_site">Open band\'s concerts</string>
     <string name="coverage">Where we look</string>
     <string name="source_stale">%1$s (not read since %2$s)</string>
