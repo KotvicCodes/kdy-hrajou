@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T11:25:04.446Z",
+ "generatedAt": "2026-12-31T11:33:31.000Z",
  "sources": [
   {
    "id": "visaci-zamek",
    "name": "visaci.cz",
    "bandId": "visaci-zamek",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 3
   },
   {
@@ -15,7 +15,7 @@
    "name": "darkgamballe.cz",
    "bandId": "dark-gamballe",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 6
   },
   {
@@ -23,7 +23,7 @@
    "name": "rybicky48.cz",
    "bandId": "rybicky-48",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 1
   },
   {
@@ -31,7 +31,7 @@
    "name": "chinaski.cz",
    "bandId": "chinaski",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 24
   },
   {
@@ -39,15 +39,15 @@
    "name": "divokejbill.cz",
    "bandId": "divokej-bill",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 21
   },
   {
    "id": "dymytry",
    "name": "dymytry.cz",
    "bandId": "dymytry",
-   "ok": false,
-   "lastOk": "2026-12-31T11:04:00.080Z",
+   "ok": true,
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 41
   },
   {
@@ -55,7 +55,7 @@
    "name": "horkyzeslize.sk",
    "bandId": "horkyze-slize",
    "ok": false,
-   "lastOk": "2026-12-31T11:04:00.080Z",
+   "lastOk": "2026-12-31T11:27:14.599Z",
    "count": 12
   },
   {
@@ -63,7 +63,7 @@
    "name": "inekafe.sk",
    "bandId": "ine-kafe",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 7
   },
   {
@@ -71,23 +71,23 @@
    "name": "krystof.net",
    "bandId": "krystof",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 4
   },
   {
    "id": "sto-zvirat",
    "name": "stozvirat.cz",
    "bandId": "sto-zvirat",
-   "ok": false,
-   "lastOk": "2026-12-31T11:04:00.080Z",
+   "ok": true,
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 48
   },
   {
    "id": "tata-bojs",
    "name": "tatabojs.cz",
    "bandId": "tata-bojs",
-   "ok": false,
-   "lastOk": "2026-12-31T11:04:00.080Z",
+   "ok": true,
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 16
   },
   {
@@ -95,7 +95,7 @@
    "name": "tomasklus.cz",
    "bandId": "tomas-klus",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 22
   },
   {
@@ -103,7 +103,7 @@
    "name": "trisestry.cz",
    "bandId": "tri-sestry",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 21
   },
   {
@@ -111,7 +111,7 @@
    "name": "udg.cz",
    "bandId": "udg",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 11
   },
   {
@@ -119,7 +119,7 @@
    "name": "wohnout.cz",
    "bandId": "wohnout",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 15
   },
   {
@@ -127,7 +127,7 @@
    "name": "argema.cz",
    "bandId": "argema",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 1
   },
   {
@@ -135,7 +135,7 @@
    "name": "benjamingsclan.com",
    "bandId": "benjaming-s-clan",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 29
   },
   {
@@ -143,7 +143,7 @@
    "name": "buty.cz",
    "bandId": "buty",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 2
   },
   {
@@ -151,7 +151,7 @@
    "name": "cechomor.cz",
    "bandId": "cechomor",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 25
   },
   {
@@ -159,7 +159,7 @@
    "name": "davidkoller.cz",
    "bandId": "david-koller",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 14
   },
   {
@@ -167,15 +167,15 @@
    "name": "desmod.sk",
    "bandId": "desmod",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 6
   },
   {
    "id": "harlej",
    "name": "harlej.cz",
    "bandId": "harlej",
-   "ok": false,
-   "lastOk": "2026-12-31T11:04:00.080Z",
+   "ok": true,
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 11
   },
   {
@@ -183,7 +183,7 @@
    "name": "insania.cz",
    "bandId": "insania",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 6
   },
   {
@@ -191,7 +191,7 @@
    "name": "jakubsmolik.cz",
    "bandId": "jakub-smolik",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 41
   },
   {
@@ -199,7 +199,7 @@
    "name": "nohavica.cz",
    "bandId": "jaromir-nohavica",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 15
   },
   {
@@ -207,7 +207,7 @@
    "name": "jelenmusic.cz",
    "bandId": "jelen",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 23
   },
   {
@@ -215,7 +215,7 @@
    "name": "karelplihal.cz",
    "bandId": "karel-plihal",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 43
   },
   {
@@ -223,7 +223,7 @@
    "name": "krucipusk.cz",
    "bandId": "krucipusk",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 7
   },
   {
@@ -231,7 +231,7 @@
    "name": "lenkafilipova.cz",
    "bandId": "lenka-filipova",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 13
   },
   {
@@ -239,7 +239,7 @@
    "name": "marekztraceny.cz",
    "bandId": "marek-ztraceny",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 10
   },
   {
@@ -247,7 +247,7 @@
    "name": "pokac.cz",
    "bandId": "pokac",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 0
   },
   {
@@ -255,7 +255,7 @@
    "name": "pragounion.cz",
    "bandId": "prago-union",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 6
   },
   {
@@ -263,7 +263,7 @@
    "name": "uzjsmedoma.com",
    "bandId": "uz-jsme-doma",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 16
   },
   {
@@ -271,7 +271,7 @@
    "name": "zakazanyovoce.cz",
    "bandId": "zakazanyovoce",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 25
   },
   {
@@ -279,203 +279,203 @@
    "name": "znc.cz",
    "bandId": "znouzectnost",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 58
   },
   {
    "id": "barrak",
    "name": "Barrák, Ostrava",
-   "ok": false,
-   "lastOk": "2026-12-31T11:04:00.080Z",
+   "ok": true,
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 64
   },
   {
    "id": "meetfactory",
    "name": "MeetFactory, Praha",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 10
   },
   {
    "id": "kabinet-muz",
    "name": "Kabinet MÚZ, Brno",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 44
   },
   {
    "id": "futurum",
    "name": "Futurum, Praha",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 30
   },
   {
    "id": "roxy",
    "name": "Roxy, Praha",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 51
   },
   {
    "id": "stoun",
    "name": "Stoun, Frýdek-Místek",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 8
   },
   {
    "id": "milevsko",
    "name": "DK Milevsko",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 18
   },
   {
    "id": "labut",
    "name": "KC Labuť, Říčany",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 29
   },
   {
    "id": "vysocina-fest",
    "name": "Vysočina Fest, Jihlava",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 4
   },
   {
    "id": "lazo-plazo",
    "name": "Lážo Plážo Fest, Otrokovice",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 11
   },
   {
    "id": "bolka-fest",
    "name": "Bolka Fest, Mladá Boleslav",
-   "ok": false,
-   "lastOk": "2026-12-31T11:00:35.749Z",
+   "ok": true,
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 17
   },
   {
    "id": "fource",
    "name": "Fource, pořadatel",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 37
   },
   {
    "id": "lucerna-music-bar",
    "name": "Lucerna Music Bar, Praha",
    "ok": false,
-   "lastOk": "2026-12-31T11:04:00.080Z",
+   "lastOk": "2026-12-31T11:27:14.599Z",
    "count": 64
   },
   {
    "id": "rock-cafe",
    "name": "Rock Café, Praha",
    "ok": false,
-   "lastOk": "2026-12-31T11:04:00.080Z",
+   "lastOk": "2026-12-31T11:27:14.599Z",
    "count": 43
   },
   {
    "id": "akropolis",
    "name": "Palác Akropolis, Praha",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 128
   },
   {
    "id": "modra-vopice",
    "name": "Modrá Vopice, Praha",
-   "ok": false,
-   "lastOk": "2026-12-31T11:04:00.080Z",
-   "count": 12
+   "ok": true,
+   "lastOk": "2026-12-31T11:33:31.000Z",
+   "count": 32
   },
   {
    "id": "malostranska-beseda",
    "name": "Malostranská beseda, Praha",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 11
   },
   {
    "id": "sono",
    "name": "Sono, Brno",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 59
   },
   {
    "id": "fleda",
    "name": "Fléda, Brno",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 27
   },
   {
    "id": "melodka",
    "name": "Melodka, Brno",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 8
   },
   {
    "id": "serikovka",
    "name": "Šeříkovka, Plzeň",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 26
   },
   {
    "id": "buena-vista",
    "name": "Buena Vista Club, Plzeň",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 4
   },
   {
    "id": "rock-for-people",
    "name": "Rock for People, Hradec Králové",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 110
   },
   {
    "id": "beats-for-love",
    "name": "Beats for Love, Ostrava",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 13
   },
   {
    "id": "mighty-sounds",
    "name": "Mighty Sounds, Tábor",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 15
   },
   {
    "id": "brutal-assault",
    "name": "Brutal Assault, Jaroměř",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 100
   },
   {
    "id": "jamrock",
    "name": "JamRock, Letohrad",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 3
   },
   {
    "id": "votvirak",
    "name": "Votvírák, Mikulov",
    "ok": true,
-   "lastOk": "2026-12-31T11:25:04.446Z",
+   "lastOk": "2026-12-31T11:33:31.000Z",
    "count": 4
   },
   {
@@ -15243,7 +15243,7 @@
    "title": "zakázanÝovoce",
    "city": "Hostinné",
    "venue": "Porciunkule",
-   "url": "https://zakazanyovoce.cz/koncerty",
+   "url": "https://www.facebook.com/events/1047150641706924",
    "date": "2027-07-31",
    "time": "18:00",
    "bandId": "zakazanyovoce",
@@ -16385,7 +16385,7 @@
    "title": "zakázanÝovoce",
    "city": "Bystřice nad Úhlavou",
    "venue": "Világoš fest",
-   "url": "https://zakazanyovoce.cz/koncerty",
+   "url": "https://www.facebook.com/events/1437875845170133",
    "date": "2027-08-07",
    "bandId": "zakazanyovoce",
    "sources": [

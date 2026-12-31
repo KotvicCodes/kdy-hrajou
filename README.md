@@ -35,6 +35,10 @@ Needs Node 22 or newer.
 
 A source that fails, or suddenly lists nothing, keeps its previous concerts and is marked in the app.
 
+The daily run happens on GitHub's servers, and a few sites refuse or ignore visitors from there although they can be
+read from elsewhere. The run's log says which and why. Do not work around a refusal, ask the site instead. `npm run collect`
+on an ordinary computer refreshes them too.
+
 Bands offered in the app are in `collector/src/bands.ts`. Mark a name that is an ordinary word, or is often played by
 cover acts, as `alone`: such a band counts only when a title names it by itself.
 
