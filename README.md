@@ -1,10 +1,27 @@
 # Kdy hrajou
 
-An Android app that shows concerts of the bands you follow in Czechia and alerts you to new ones.
-No accounts, no tracking. The app is in Czech and English.
+An Android app that shows concerts of the bands you follow in Czechia and alerts you to new ones. The name means
+"when are they playing". No accounts, no tracking. The app is in Czech and English.
 
-**Install:** download the APK from [Releases](https://github.com/KotvicCodes/kdy-hrajou/releases) and open it on a
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/concerts-dark.png"><img src="docs/concerts-light.png" width="280" alt="List of upcoming concerts by month, each with a date, city, time and venue"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/bands-dark.png"><img src="docs/bands-light.png" width="280" alt="List of followed bands with the number of their concerts, and other bands to follow"></picture>
+</p>
+
+The bands and venues in the pictures are made up.
+
+**Install:** download the APK from [Releases](https://github.com/KotvicCodes/kdy-hrajou/releases/latest) and open it on a
 phone with Android 8 or newer. The app does not update itself, so look there for new versions too.
+
+What is interesting inside:
+
+- **There is no server.** A scheduled GitHub run reads the sites of bands, clubs and festivals every morning and saves
+  one [list of concerts](public/data/feed.json) in this repository. The app downloads that.
+- **Nobody learns whom you follow.** Your phone gets the whole list and picks your bands itself.
+- **It knows a band from its cover band.** "Tribute to" and "revival" do not count, and a band named like an ordinary
+  word counts only when a title names it by itself ([`text.ts`](collector/src/text.ts)).
+- **It asks nicely.** Sites that forbid reuse or automated reading are not read, and
+  [`sources.ts`](collector/src/sources.ts) lists them.
 
 ## Bands, venues and promoters
 
